@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tesla Model X Plaid · Interactive Exploded View</title>
+<link rel="icon" href="data:," />
+<link rel="stylesheet" href="./style.css" />
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.js", "three/addons/": "./vendor/addons/" } }
+</script>
+</head>
+<body>
+<div class="top-links"><a href="./plate.html">Exploded plate ↗</a><a href="./zh/" class="accent">Chinese</a></div>
+<canvas id="scene"></canvas>
+<div id="vignette"></div>
+<div id="labels"></div>
+
+<!-- loading overlay -->
+<div id="loader">
+  <div class="loader-box">
+    <div class="loader-kicker">PROCEDURAL VEHICLE MODEL</div>
+    <div class="loader-title">TESLA MODEL X <span>PLAID</span></div>
+    <div class="loader-sub">Loading 588 parts · 7,920 battery cells · 789,080 triangles</div>
+    <div class="loader-bar"><div id="loader-fill"></div></div>
+    <div class="loader-pct" id="loader-pct">0%</div>
+  </div>
+</div>
+
+<!-- header -->
+<header class="brand">
+  <div class="brand-mark"><span></span></div>
+  <div class="brand-text">
+    <div class="brand-kicker">2023 · STEALTH GREY · SIX-SEAT · TRI-MOTOR</div>
+    <h1>TESLA MODEL X <em>PLAID</em></h1>
+    <p>Procedural full-vehicle reconstruction · interactive exploded view</p>
+  </div>
+  <div class="stats">
+    <div class="stat"><b id="stat-parts">588</b><small>NAMED PARTS</small></div>
+    <div class="stat"><b>7,920</b><small>18650 CELLS</small></div>
+    <div class="stat"><b>3</b><small>DRIVE MOTORS</small></div>
+    <div class="stat"><b>1,020</b><small>HORSEPOWER</small></div>
+  </div>
+</header>
+
+<!-- view presets -->
+<nav class="presets" id="presets">
+  <button data-preset="hero" class="active">Assembled <small>VEHICLE</small></button>
+  <button data-preset="exploded">Exploded <small>ALL PARTS</small></button>
+  <button data-preset="front">Front <small>FASCIA</small></button>
+  <button data-preset="chassis">Chassis <small>EV SYSTEMS</small></button>
+  <button data-preset="battery">Battery <small>7,920 CELLS</small></button>
+  <button data-preset="cabin">Cabin <small>6 SEATS</small></button>
+</nav>
+
+<!-- left panel: controls -->
+<aside class="panel panel-left" id="panel-left">
+  <div class="panel-head">
+    <span>Disassembly <small>EXPLODE CONTROL</small></span>
+    <span class="pill" id="explode-readout">0%</span>
+  </div>
+  <div class="slider-wrap">
+    <input id="explode-slider" type="range" min="0" max="100" value="0" step="1" />
+    <div class="slider-scale"><span>Assembled</span><span>25</span><span>50</span><span>75</span><span>Fully exploded</span></div>
+  </div>
+  <div class="quick-row">
+    <button id="btn-collapse" class="ghost">Collapse</button>
+    <button id="btn-explode" class="solid">Explode all</button>
+  </div>
+
+  <div class="divider"></div>
+  <div class="section-title">Structure layers</div>
+  <div class="layers" id="layers"></div>
+
+  <div class="divider"></div>
+  <div class="section-title">Display</div>
+  <div class="toggles">
+    <label class="switch"><input type="checkbox" id="toggle-labels" checked><span></span>Callouts</label>
+    <label class="switch"><input type="checkbox" id="toggle-rotate"><span></span>Auto-rotate</label>
+    <label class="switch"><input type="checkbox" id="toggle-wire"><span></span>Wireframe</label>
+  </div>
+  <div class="mini-note">Drag to orbit · Scroll to zoom · Right-drag to pan · Click a part for details</div>
+</aside>
+
+<!-- right panel: info + library -->
+<aside class="panel panel-right" id="panel-right">
+  <div class="tabs">
+    <button class="tab active" data-tab="info">Part details <small>INFO</small></button>
+    <button class="tab" data-tab="library">Parts library <small>588</small></button>
+  </div>
+
+  <div class="tab-body" id="tab-info">
+    <div id="info-empty">
+      <div class="empty-glyph">◎</div>
+      <div class="empty-title">Select a part</div>
+      <p>Click any part in the 3D view, or open the Parts library to search all 588 components. Drag the slider on the left to pull the vehicle apart.</p>
+      <div class="spec-grid">
+        <div><b>5,057 × 1,999 × 1,680</b><span>Length × width × height (mm)</span></div>
+        <div><b>2,965 mm</b><span>WHEELBASE</span></div>
+        <div><b>0.24 Cd</b><span>DRAG COEFFICIENT</span></div>
+        <div><b>22″ Turbine</b><span>265/35 &amp; 285/35 R22</span></div>
+        <div><b>110s72p</b><span>5 MODULES · 407 V</span></div>
+        <div><b>395 / 365 mm</b><span>FRONT / REAR VENTILATED ROTORS</span></div>
+      </div>
+    </div>
+    <div id="info-card" class="hidden">
+      <div class="part-group" id="info-group">GROUP</div>
+      <div class="part-name" id="info-name">part_name</div>
+      <p class="part-desc" id="info-desc"></p>
+      <div class="meta-grid">
+        <div><span>LAYER</span><b id="info-layer">—</b></div>
+        <div><span>MATERIAL</span><b id="info-mat">—</b></div>
+        <div><span>EXPLODE VECTOR</span><b id="info-vec">—</b></div>
+        <div><span>GROUP</span><b id="info-groupright">—</b></div>
+      </div>
+      <div class="info-actions">
+        <button id="btn-focus" class="solid small">Focus part</button>
+        <button id="btn-clear" class="ghost small">Clear selection</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="tab-body hidden" id="tab-library">
+    <div class="search-wrap">
+      <input id="search" type="text" placeholder="Search: battery / falcon / brake / seat ..." autocomplete="off" />
+      <span id="search-count">588 / 588</span>
+    </div>
+    <div class="chips" id="chips"></div>
+    <div class="part-list" id="part-list"></div>
+  </div>
+</aside>
+
+<footer class="hint">
+  <span><kbd>E</kbd> Explode / collapse</span>
+  <span><kbd>L</kbd> Callouts</span>
+  <span><kbd>R</kbd> Auto-rotate</span>
+  <span><kbd>Esc</kbd> Clear selection</span>
+  <span class="sep">·</span>
+  <span>Procedural model, not affiliated with Tesla. For structural review and learning.</span>
+</footer>
+
+<div id="toast"></div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

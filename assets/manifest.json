@@ -1,0 +1,6470 @@
+[
+ {
+  "name": "body_shell",
+  "group": "body",
+  "explode": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "desc": "Aluminium-intensive body-in-white shell, 26 mm hollow walls, door + falcon apertures, hood and roof cut-outs",
+  "mat": "paint"
+ },
+ {
+  "name": "door_front_L_skin",
+  "group": "front_doors",
+  "explode": [
+   0.08,
+   0.62,
+   0.04
+  ],
+  "desc": "Front door outer skin, aluminium, flush handle aperture hidden by handle",
+  "mat": "paint"
+ },
+ {
+  "name": "door_front_L_seal",
+  "group": "front_doors",
+  "explode": [
+   0.08,
+   0.62,
+   0.04
+  ],
+  "desc": "Front door window rubber seal / run channel",
+  "mat": "trim_black"
+ },
+ {
+  "name": "door_front_L_glass",
+  "group": "front_doors",
+  "explode": [
+   0.08,
+   0.62,
+   0.04
+  ],
+  "desc": "Front door laminated acoustic privacy glass",
+  "mat": "glass_dark"
+ },
+ {
+  "name": "door_front_R_skin",
+  "group": "front_doors",
+  "explode": [
+   0.08,
+   -0.62,
+   0.04
+  ],
+  "desc": "Front door outer skin, aluminium, flush handle aperture hidden by handle",
+  "mat": "paint"
+ },
+ {
+  "name": "door_front_R_seal",
+  "group": "front_doors",
+  "explode": [
+   0.08,
+   -0.62,
+   0.04
+  ],
+  "desc": "Front door window rubber seal / run channel",
+  "mat": "trim_black"
+ },
+ {
+  "name": "door_front_R_glass",
+  "group": "front_doors",
+  "explode": [
+   0.08,
+   -0.62,
+   0.04
+  ],
+  "desc": "Front door laminated acoustic privacy glass",
+  "mat": "glass_dark"
+ },
+ {
+  "name": "door_rear_lower_L_skin",
+  "group": "rear_doors",
+  "explode": [
+   -0.04,
+   0.66,
+   0.02
+  ],
+  "desc": "Falcon-wing door LOWER outer skin (double-articulating rear door, curved wheel-arch cut line)",
+  "mat": "paint"
+ },
+ {
+  "name": "falcon_L_side_seal",
+  "group": "falcon_wings",
+  "explode": [
+   -0.08,
+   0.52,
+   0.86
+  ],
+  "desc": "Falcon-wing side window seal / outer frame",
+  "mat": "trim_black"
+ },
+ {
+  "name": "falcon_L_side_glass",
+  "group": "falcon_wings",
+  "explode": [
+   -0.08,
+   0.52,
+   0.86
+  ],
+  "desc": "Falcon-wing side privacy glass",
+  "mat": "glass_dark"
+ },
+ {
+  "name": "falcon_L_roof_frit",
+  "group": "falcon_wings",
+  "explode": [
+   -0.08,
+   0.52,
+   0.86
+  ],
+  "desc": "Falcon-wing roof glass ceramic frit border / frame",
+  "mat": "trim_black"
+ },
+ {
+  "name": "falcon_L_roof_glass",
+  "group": "falcon_wings",
+  "explode": [
+   -0.08,
+   0.52,
+   0.86
+  ],
+  "desc": "Falcon-wing roof laminated glass panel (moves with the wing)",
+  "mat": "glass_roof"
+ },
+ {
+  "name": "falcon_L_roof_rail",
+  "group": "falcon_wings",
+  "explode": [
+   -0.08,
+   0.52,
+   0.86
+  ],
+  "desc": "Falcon-wing painted roof rail cap",
+  "mat": "paint"
+ },
+ {
+  "name": "door_rear_lower_R_skin",
+  "group": "rear_doors",
+  "explode": [
+   -0.04,
+   -0.66,
+   0.02
+  ],
+  "desc": "Falcon-wing door LOWER outer skin (double-articulating rear door, curved wheel-arch cut line)",
+  "mat": "paint"
+ },
+ {
+  "name": "falcon_R_side_seal",
+  "group": "falcon_wings",
+  "explode": [
+   -0.08,
+   -0.52,
+   0.86
+  ],
+  "desc": "Falcon-wing side window seal / outer frame",
+  "mat": "trim_black"
+ },
+ {
+  "name": "falcon_R_side_glass",
+  "group": "falcon_wings",
+  "explode": [
+   -0.08,
+   -0.52,
+   0.86
+  ],
+  "desc": "Falcon-wing side privacy glass",
+  "mat": "glass_dark"
+ },
+ {
+  "name": "falcon_R_roof_frit",
+  "group": "falcon_wings",
+  "explode": [
+   -0.08,
+   -0.52,
+   0.86
+  ],
+  "desc": "Falcon-wing roof glass ceramic frit border / frame",
+  "mat": "trim_black"
+ },
+ {
+  "name": "falcon_R_roof_glass",
+  "group": "falcon_wings",
+  "explode": [
+   -0.08,
+   -0.52,
+   0.86
+  ],
+  "desc": "Falcon-wing roof laminated glass panel (moves with the wing)",
+  "mat": "glass_roof"
+ },
+ {
+  "name": "falcon_R_roof_rail",
+  "group": "falcon_wings",
+  "explode": [
+   -0.08,
+   -0.52,
+   0.86
+  ],
+  "desc": "Falcon-wing painted roof rail cap",
+  "mat": "paint"
+ },
+ {
+  "name": "windshield_frit",
+  "group": "windshield",
+  "explode": [
+   0.1,
+   0.0,
+   0.58
+  ],
+  "desc": "Panoramic windshield black ceramic frit band",
+  "mat": "trim_black"
+ },
+ {
+  "name": "windshield_glass",
+  "group": "windshield",
+  "explode": [
+   0.1,
+   0.0,
+   0.58
+  ],
+  "desc": "Single-piece panoramic windshield extending over front seats",
+  "mat": "glass_clear"
+ },
+ {
+  "name": "roof_spine_applique",
+  "group": "roof_applique",
+  "explode": [
+   0.0,
+   0.0,
+   0.48
+  ],
+  "desc": "Gloss-black centre spine applique between falcon-wing roof panels",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "roof_spine_sensors",
+  "group": "roof_applique",
+  "explode": [
+   0.0,
+   0.0,
+   0.48
+  ],
+  "desc": "Spine ultrasonic sensors and interior dome-lamp lens",
+  "mat": "dark_chrome"
+ },
+ {
+  "name": "hood_skin",
+  "group": "hood",
+  "explode": [
+   0.58,
+   0.0,
+   0.56
+  ],
+  "desc": "Aluminium hood outer skin with double crown",
+  "mat": "paint"
+ },
+ {
+  "name": "hood_inner_frame",
+  "group": "hood",
+  "explode": [
+   0.58,
+   0.0,
+   0.56
+  ],
+  "desc": "Hood inner reinforcement frame, crash ribs and hinge mounts",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "hood_hinges_latches",
+  "group": "hood",
+  "explode": [
+   0.58,
+   0.0,
+   0.56
+  ],
+  "desc": "Hood hinges and secondary latches",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "hood_washer_nozzles",
+  "group": "hood",
+  "explode": [
+   0.58,
+   0.0,
+   0.56
+  ],
+  "desc": "Heated windshield washer nozzles",
+  "mat": "plastic"
+ },
+ {
+  "name": "frunk_tub",
+  "group": "frunk",
+  "explode": [
+   0.1,
+   0.0,
+   0.3
+  ],
+  "desc": "Front trunk (frunk) moulded polymer tub, 7.1 cu ft-class volume",
+  "mat": "plastic"
+ },
+ {
+  "name": "frunk_seal",
+  "group": "frunk",
+  "explode": [
+   0.1,
+   0.0,
+   0.3
+  ],
+  "desc": "Frunk lid perimeter weather seal",
+  "mat": "rubber"
+ },
+ {
+  "name": "frunk_latch",
+  "group": "frunk",
+  "explode": [
+   0.1,
+   0.0,
+   0.3
+  ],
+  "desc": "Frunk latch and striker",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "frunk_service_caps",
+  "group": "frunk",
+  "explode": [
+   0.1,
+   0.0,
+   0.3
+  ],
+  "desc": "Washer, brake-fluid and jump-post service caps",
+  "mat": "label_amber"
+ },
+ {
+  "name": "frunk_battery_cover",
+  "group": "frunk",
+  "explode": [
+   0.1,
+   0.0,
+   0.3
+  ],
+  "desc": "12V / auxiliary battery cover",
+  "mat": "plastic"
+ },
+ {
+  "name": "frunk_warning_label",
+  "group": "frunk",
+  "explode": [
+   0.1,
+   0.0,
+   0.3
+  ],
+  "desc": "High-voltage warning label",
+  "mat": "label_amber"
+ },
+ {
+  "name": "frunk_gas_struts",
+  "group": "frunk",
+  "explode": [
+   0.1,
+   0.0,
+   0.3
+  ],
+  "desc": "Twin gas-pressure struts with ball-joint ends for the hood",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "wheel_FL_tire",
+  "group": "wheels",
+  "explode": [
+   0.04,
+   0.88,
+   0.0
+  ],
+  "desc": "22x9.0J front tyre, 265/35 R22 102Y XL, 4 circumferential grooves + 128 lateral sipes",
+  "mat": "tire"
+ },
+ {
+  "name": "wheel_FL_rim",
+  "group": "wheels",
+  "explode": [
+   0.04,
+   0.88,
+   0.0
+  ],
+  "desc": "22-inch Turbine forged wheel, 22x9.0J front, 10 twisted blades, 5x120 PCD, CB 64.1 mm",
+  "mat": "onyx"
+ },
+ {
+  "name": "wheel_FL_center_cap",
+  "group": "wheels",
+  "explode": [
+   0.04,
+   0.88,
+   0.0
+  ],
+  "desc": "Centre cap, gloss black",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "wheel_FL_center_T",
+  "group": "wheels",
+  "explode": [
+   0.04,
+   0.98,
+   0.0
+  ],
+  "desc": "Tesla T centre emblem (chrome)",
+  "mat": "chrome"
+ },
+ {
+  "name": "wheel_FL_lug_nuts",
+  "group": "wheels",
+  "explode": [
+   0.04,
+   1.12,
+   0.0
+  ],
+  "desc": "5x lug nuts, 21 mm hex, M14x1.5, 175 Nm, PCD 5x120",
+  "mat": "zinc"
+ },
+ {
+  "name": "wheel_FL_valve",
+  "group": "wheels",
+  "explode": [
+   0.04,
+   0.88,
+   0.0
+  ],
+  "desc": "Tyre valve stem with cap, TPMS sensor valve",
+  "mat": "black_oxide"
+ },
+ {
+  "name": "brake_FL_rotor",
+  "group": "brakes",
+  "explode": [
+   0.05,
+   0.42,
+   0.02
+  ],
+  "desc": "Ventilated cross-drilled brake disc, 395 x 32 mm, 32 cooling vanes, 54 drilled holes",
+  "mat": "disc_steel"
+ },
+ {
+  "name": "brake_FL_hat",
+  "group": "brakes",
+  "explode": [
+   0.05,
+   0.42,
+   0.02
+  ],
+  "desc": "Rotor hat / bell with 5 lug holes and centre bore",
+  "mat": "disc_hat"
+ },
+ {
+  "name": "brake_FL_studs",
+  "group": "brakes",
+  "explode": [
+   0.05,
+   0.52,
+   0.02
+  ],
+  "desc": "5x wheel studs, M14x1.5, pressed into hub flange",
+  "mat": "black_oxide"
+ },
+ {
+  "name": "brake_FL_disc_screws",
+  "group": "brakes",
+  "explode": [
+   0.05,
+   0.48,
+   0.02
+  ],
+  "desc": "3x disc retaining screws (countersunk Torx)",
+  "mat": "zinc"
+ },
+ {
+  "name": "brake_FL_caliper",
+  "group": "brakes",
+  "explode": [
+   0.05,
+   0.42,
+   0.02
+  ],
+  "desc": "Front 4-piston fixed monobloc caliper, red, with stiffening bridge",
+  "mat": "caliper_red"
+ },
+ {
+  "name": "brake_FL_pads",
+  "group": "brakes",
+  "explode": [
+   0.05,
+   0.42,
+   0.02
+  ],
+  "desc": "Brake pad pair (low-metallic), 10.5 mm front / 8.5 mm rear friction material",
+  "mat": "pad"
+ },
+ {
+  "name": "brake_FL_caliper_bolts",
+  "group": "brakes",
+  "explode": [
+   0.05,
+   0.42,
+   0.02
+  ],
+  "desc": "Caliper mounting bolts (M12) and bridge bolts (M8)",
+  "mat": "zinc"
+ },
+ {
+  "name": "brake_FL_hose_bleeder",
+  "group": "brakes",
+  "explode": [
+   0.05,
+   0.42,
+   0.02
+  ],
+  "desc": "Braided brake hose, banjo fitting and bleed nipple",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "brake_FL_caliper_lettering",
+  "group": "brakes",
+  "explode": [
+   0.05,
+   0.42,
+   0.02
+  ],
+  "desc": "Raised caliper lettering",
+  "mat": "caliper_text"
+ },
+ {
+  "name": "wheel_FR_tire",
+  "group": "wheels",
+  "explode": [
+   0.04,
+   -0.88,
+   0.0
+  ],
+  "desc": "22x9.0J front tyre, 265/35 R22 102Y XL, 4 circumferential grooves + 128 lateral sipes",
+  "mat": "tire"
+ },
+ {
+  "name": "wheel_FR_rim",
+  "group": "wheels",
+  "explode": [
+   0.04,
+   -0.88,
+   0.0
+  ],
+  "desc": "22-inch Turbine forged wheel, 22x9.0J front, 10 twisted blades, 5x120 PCD, CB 64.1 mm",
+  "mat": "onyx"
+ },
+ {
+  "name": "wheel_FR_center_cap",
+  "group": "wheels",
+  "explode": [
+   0.04,
+   -0.88,
+   0.0
+  ],
+  "desc": "Centre cap, gloss black",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "wheel_FR_center_T",
+  "group": "wheels",
+  "explode": [
+   0.04,
+   -0.98,
+   0.0
+  ],
+  "desc": "Tesla T centre emblem (chrome)",
+  "mat": "chrome"
+ },
+ {
+  "name": "wheel_FR_lug_nuts",
+  "group": "wheels",
+  "explode": [
+   0.04,
+   -1.12,
+   0.0
+  ],
+  "desc": "5x lug nuts, 21 mm hex, M14x1.5, 175 Nm, PCD 5x120",
+  "mat": "zinc"
+ },
+ {
+  "name": "wheel_FR_valve",
+  "group": "wheels",
+  "explode": [
+   0.04,
+   -0.88,
+   0.0
+  ],
+  "desc": "Tyre valve stem with cap, TPMS sensor valve",
+  "mat": "black_oxide"
+ },
+ {
+  "name": "brake_FR_rotor",
+  "group": "brakes",
+  "explode": [
+   0.05,
+   -0.42,
+   0.02
+  ],
+  "desc": "Ventilated cross-drilled brake disc, 395 x 32 mm, 32 cooling vanes, 54 drilled holes",
+  "mat": "disc_steel"
+ },
+ {
+  "name": "brake_FR_hat",
+  "group": "brakes",
+  "explode": [
+   0.05,
+   -0.42,
+   0.02
+  ],
+  "desc": "Rotor hat / bell with 5 lug holes and centre bore",
+  "mat": "disc_hat"
+ },
+ {
+  "name": "brake_FR_studs",
+  "group": "brakes",
+  "explode": [
+   0.05,
+   -0.52,
+   0.02
+  ],
+  "desc": "5x wheel studs, M14x1.5, pressed into hub flange",
+  "mat": "black_oxide"
+ },
+ {
+  "name": "brake_FR_disc_screws",
+  "group": "brakes",
+  "explode": [
+   0.05,
+   -0.48,
+   0.02
+  ],
+  "desc": "3x disc retaining screws (countersunk Torx)",
+  "mat": "zinc"
+ },
+ {
+  "name": "brake_FR_caliper",
+  "group": "brakes",
+  "explode": [
+   0.05,
+   -0.42,
+   0.02
+  ],
+  "desc": "Front 4-piston fixed monobloc caliper, red, with stiffening bridge",
+  "mat": "caliper_red"
+ },
+ {
+  "name": "brake_FR_pads",
+  "group": "brakes",
+  "explode": [
+   0.05,
+   -0.42,
+   0.02
+  ],
+  "desc": "Brake pad pair (low-metallic), 10.5 mm front / 8.5 mm rear friction material",
+  "mat": "pad"
+ },
+ {
+  "name": "brake_FR_caliper_bolts",
+  "group": "brakes",
+  "explode": [
+   0.05,
+   -0.42,
+   0.02
+  ],
+  "desc": "Caliper mounting bolts (M12) and bridge bolts (M8)",
+  "mat": "zinc"
+ },
+ {
+  "name": "brake_FR_hose_bleeder",
+  "group": "brakes",
+  "explode": [
+   0.05,
+   -0.42,
+   0.02
+  ],
+  "desc": "Braided brake hose, banjo fitting and bleed nipple",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "brake_FR_caliper_lettering",
+  "group": "brakes",
+  "explode": [
+   0.05,
+   -0.42,
+   0.02
+  ],
+  "desc": "Raised caliper lettering",
+  "mat": "caliper_text"
+ },
+ {
+  "name": "wheel_RL_tire",
+  "group": "wheels",
+  "explode": [
+   -0.04,
+   0.92,
+   0.0
+  ],
+  "desc": "22x10.0J rear tyre, 285/35 R22 106Y XL, 4 circumferential grooves + 128 lateral sipes",
+  "mat": "tire"
+ },
+ {
+  "name": "wheel_RL_rim",
+  "group": "wheels",
+  "explode": [
+   -0.04,
+   0.92,
+   0.0
+  ],
+  "desc": "22-inch Turbine forged wheel, 22x10.0J rear, 10 twisted blades, 5x120 PCD, CB 64.1 mm",
+  "mat": "onyx"
+ },
+ {
+  "name": "wheel_RL_center_cap",
+  "group": "wheels",
+  "explode": [
+   -0.04,
+   0.92,
+   0.0
+  ],
+  "desc": "Centre cap, gloss black",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "wheel_RL_center_T",
+  "group": "wheels",
+  "explode": [
+   -0.04,
+   1.02,
+   0.0
+  ],
+  "desc": "Tesla T centre emblem (chrome)",
+  "mat": "chrome"
+ },
+ {
+  "name": "wheel_RL_lug_nuts",
+  "group": "wheels",
+  "explode": [
+   -0.04,
+   1.1600000000000001,
+   0.0
+  ],
+  "desc": "5x lug nuts, 21 mm hex, M14x1.5, 175 Nm, PCD 5x120",
+  "mat": "zinc"
+ },
+ {
+  "name": "wheel_RL_valve",
+  "group": "wheels",
+  "explode": [
+   -0.04,
+   0.92,
+   0.0
+  ],
+  "desc": "Tyre valve stem with cap, TPMS sensor valve",
+  "mat": "black_oxide"
+ },
+ {
+  "name": "brake_RL_rotor",
+  "group": "brakes",
+  "explode": [
+   -0.05,
+   0.44,
+   0.02
+  ],
+  "desc": "Ventilated cross-drilled brake disc, 365 x 28 mm, 32 cooling vanes, 54 drilled holes",
+  "mat": "disc_steel"
+ },
+ {
+  "name": "brake_RL_hat",
+  "group": "brakes",
+  "explode": [
+   -0.05,
+   0.44,
+   0.02
+  ],
+  "desc": "Rotor hat / bell with 5 lug holes and centre bore",
+  "mat": "disc_hat"
+ },
+ {
+  "name": "brake_RL_studs",
+  "group": "brakes",
+  "explode": [
+   -0.05,
+   0.54,
+   0.02
+  ],
+  "desc": "5x wheel studs, M14x1.5, pressed into hub flange",
+  "mat": "black_oxide"
+ },
+ {
+  "name": "brake_RL_disc_screws",
+  "group": "brakes",
+  "explode": [
+   -0.05,
+   0.5,
+   0.02
+  ],
+  "desc": "3x disc retaining screws (countersunk Torx)",
+  "mat": "zinc"
+ },
+ {
+  "name": "brake_RL_caliper",
+  "group": "brakes",
+  "explode": [
+   -0.05,
+   0.44,
+   0.02
+  ],
+  "desc": "Rear single-piston floating caliper with integrated electric parking brake, red",
+  "mat": "caliper_red"
+ },
+ {
+  "name": "brake_RL_pads",
+  "group": "brakes",
+  "explode": [
+   -0.05,
+   0.44,
+   0.02
+  ],
+  "desc": "Brake pad pair (low-metallic), 10.5 mm front / 8.5 mm rear friction material",
+  "mat": "pad"
+ },
+ {
+  "name": "brake_RL_caliper_bolts",
+  "group": "brakes",
+  "explode": [
+   -0.05,
+   0.44,
+   0.02
+  ],
+  "desc": "Caliper mounting bolts (M12) and bridge bolts (M8)",
+  "mat": "zinc"
+ },
+ {
+  "name": "brake_RL_hose_bleeder",
+  "group": "brakes",
+  "explode": [
+   -0.05,
+   0.44,
+   0.02
+  ],
+  "desc": "Braided brake hose, banjo fitting and bleed nipple",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "wheel_RR_tire",
+  "group": "wheels",
+  "explode": [
+   -0.04,
+   -0.92,
+   0.0
+  ],
+  "desc": "22x10.0J rear tyre, 285/35 R22 106Y XL, 4 circumferential grooves + 128 lateral sipes",
+  "mat": "tire"
+ },
+ {
+  "name": "wheel_RR_rim",
+  "group": "wheels",
+  "explode": [
+   -0.04,
+   -0.92,
+   0.0
+  ],
+  "desc": "22-inch Turbine forged wheel, 22x10.0J rear, 10 twisted blades, 5x120 PCD, CB 64.1 mm",
+  "mat": "onyx"
+ },
+ {
+  "name": "wheel_RR_center_cap",
+  "group": "wheels",
+  "explode": [
+   -0.04,
+   -0.92,
+   0.0
+  ],
+  "desc": "Centre cap, gloss black",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "wheel_RR_center_T",
+  "group": "wheels",
+  "explode": [
+   -0.04,
+   -1.02,
+   0.0
+  ],
+  "desc": "Tesla T centre emblem (chrome)",
+  "mat": "chrome"
+ },
+ {
+  "name": "wheel_RR_lug_nuts",
+  "group": "wheels",
+  "explode": [
+   -0.04,
+   -1.1600000000000001,
+   0.0
+  ],
+  "desc": "5x lug nuts, 21 mm hex, M14x1.5, 175 Nm, PCD 5x120",
+  "mat": "zinc"
+ },
+ {
+  "name": "wheel_RR_valve",
+  "group": "wheels",
+  "explode": [
+   -0.04,
+   -0.92,
+   0.0
+  ],
+  "desc": "Tyre valve stem with cap, TPMS sensor valve",
+  "mat": "black_oxide"
+ },
+ {
+  "name": "brake_RR_rotor",
+  "group": "brakes",
+  "explode": [
+   -0.05,
+   -0.44,
+   0.02
+  ],
+  "desc": "Ventilated cross-drilled brake disc, 365 x 28 mm, 32 cooling vanes, 54 drilled holes",
+  "mat": "disc_steel"
+ },
+ {
+  "name": "brake_RR_hat",
+  "group": "brakes",
+  "explode": [
+   -0.05,
+   -0.44,
+   0.02
+  ],
+  "desc": "Rotor hat / bell with 5 lug holes and centre bore",
+  "mat": "disc_hat"
+ },
+ {
+  "name": "brake_RR_studs",
+  "group": "brakes",
+  "explode": [
+   -0.05,
+   -0.54,
+   0.02
+  ],
+  "desc": "5x wheel studs, M14x1.5, pressed into hub flange",
+  "mat": "black_oxide"
+ },
+ {
+  "name": "brake_RR_disc_screws",
+  "group": "brakes",
+  "explode": [
+   -0.05,
+   -0.5,
+   0.02
+  ],
+  "desc": "3x disc retaining screws (countersunk Torx)",
+  "mat": "zinc"
+ },
+ {
+  "name": "brake_RR_caliper",
+  "group": "brakes",
+  "explode": [
+   -0.05,
+   -0.44,
+   0.02
+  ],
+  "desc": "Rear single-piston floating caliper with integrated electric parking brake, red",
+  "mat": "caliper_red"
+ },
+ {
+  "name": "brake_RR_pads",
+  "group": "brakes",
+  "explode": [
+   -0.05,
+   -0.44,
+   0.02
+  ],
+  "desc": "Brake pad pair (low-metallic), 10.5 mm front / 8.5 mm rear friction material",
+  "mat": "pad"
+ },
+ {
+  "name": "brake_RR_caliper_bolts",
+  "group": "brakes",
+  "explode": [
+   -0.05,
+   -0.44,
+   0.02
+  ],
+  "desc": "Caliper mounting bolts (M12) and bridge bolts (M8)",
+  "mat": "zinc"
+ },
+ {
+  "name": "brake_RR_hose_bleeder",
+  "group": "brakes",
+  "explode": [
+   -0.05,
+   -0.44,
+   0.02
+  ],
+  "desc": "Braided brake hose, banjo fitting and bleed nipple",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "front_bumper_fascia",
+  "group": "front_bumper",
+  "explode": [
+   0.8,
+   0.0,
+   -0.04
+  ],
+  "desc": "Front bumper fascia / energy-absorbing cover, painted, wraps around nose to fenders",
+  "mat": "paint"
+ },
+ {
+  "name": "front_lip",
+  "group": "front_bumper",
+  "explode": [
+   0.8,
+   0.0,
+   -0.04
+  ],
+  "desc": "Front lower lip / chin spoiler, satin black",
+  "mat": "trim_black"
+ },
+ {
+  "name": "front_intake_insert",
+  "group": "front_bumper",
+  "explode": [
+   0.8,
+   0.0,
+   -0.04
+  ],
+  "desc": "Lower front intake, gloss-black bezel",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "front_intake_slats",
+  "group": "front_bumper",
+  "explode": [
+   0.8,
+   0.0,
+   -0.04
+  ],
+  "desc": "4 horizontal active-grille-shutter slats in the lower intake",
+  "mat": "trim_black"
+ },
+ {
+  "name": "front_air_curtains",
+  "group": "front_bumper",
+  "explode": [
+   0.8,
+   0.0,
+   -0.04
+  ],
+  "desc": "Left/right vertical air-curtain vents, gloss black",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "front_vent_drl",
+  "group": "front_bumper",
+  "explode": [
+   0.8,
+   0.0,
+   -0.04
+  ],
+  "desc": "Vertical LED signature strips in the front air curtains",
+  "mat": "led_white"
+ },
+ {
+  "name": "front_ultrasonic_sensors",
+  "group": "front_bumper",
+  "explode": [
+   0.8,
+   0.0,
+   -0.04
+  ],
+  "desc": "6x front ultrasonic parking sensors",
+  "mat": "dark_chrome"
+ },
+ {
+  "name": "front_t_strip",
+  "group": "front_bumper",
+  "explode": [
+   0.8,
+   0.0,
+   -0.04
+  ],
+  "desc": "Gloss-black nose applique joining the inner tips of both headlamps",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "front_t_emblem",
+  "group": "front_bumper",
+  "explode": [
+   0.8,
+   0.0,
+   -0.04
+  ],
+  "desc": "Tesla T emblem, chrome, on front applique",
+  "mat": "chrome"
+ },
+ {
+  "name": "front_camera",
+  "group": "front_bumper",
+  "explode": [
+   0.8,
+   0.0,
+   -0.04
+  ],
+  "desc": "Forward-facing Autopilot camera",
+  "mat": "projector"
+ },
+ {
+  "name": "headlight_L_housing",
+  "group": "headlights",
+  "explode": [
+   0.52,
+   0.22,
+   0.14
+  ],
+  "desc": "Headlamp black housing/bezel, swept back around the fender corner",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "headlight_L_lens",
+  "group": "headlights",
+  "explode": [
+   0.52,
+   0.22,
+   0.14
+  ],
+  "desc": "Headlamp outer polycarbonate lens, clear, boomerang swept-back shape",
+  "mat": "lens_smoke"
+ },
+ {
+  "name": "headlight_L_drl",
+  "group": "headlights",
+  "explode": [
+   0.52,
+   0.22,
+   0.14
+  ],
+  "desc": "LED daytime running light: lower L-shaped blade + inner vertical light pipe",
+  "mat": "led_white"
+ },
+ {
+  "name": "headlight_L_amber_marker",
+  "group": "headlights",
+  "explode": [
+   0.52,
+   0.22,
+   0.14
+  ],
+  "desc": "Amber side-marker / turn-signal light pipe",
+  "mat": "lens_amber"
+ },
+ {
+  "name": "headlight_L_optics",
+  "group": "headlights",
+  "explode": [
+   0.52,
+   0.22,
+   0.14
+  ],
+  "desc": "Matrix-LED projector reflector dishes and chrome bezel rings (2x)",
+  "mat": "chrome"
+ },
+ {
+  "name": "headlight_L_projector_lenses",
+  "group": "headlights",
+  "explode": [
+   0.52,
+   0.22,
+   0.14
+  ],
+  "desc": "Projector lens elements, dark optical glass (2x)",
+  "mat": "projector"
+ },
+ {
+  "name": "headlight_L_bracket",
+  "group": "headlights",
+  "explode": [
+   0.28600000000000003,
+   0.12100000000000001,
+   0.07700000000000001
+  ],
+  "desc": "Headlamp carrier bracket (3-point mount)",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "headlight_R_housing",
+  "group": "headlights",
+  "explode": [
+   0.52,
+   -0.22,
+   0.14
+  ],
+  "desc": "Headlamp black housing/bezel, swept back around the fender corner",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "headlight_R_lens",
+  "group": "headlights",
+  "explode": [
+   0.52,
+   -0.22,
+   0.14
+  ],
+  "desc": "Headlamp outer polycarbonate lens, clear, boomerang swept-back shape",
+  "mat": "lens_smoke"
+ },
+ {
+  "name": "headlight_R_drl",
+  "group": "headlights",
+  "explode": [
+   0.52,
+   -0.22,
+   0.14
+  ],
+  "desc": "LED daytime running light: lower L-shaped blade + inner vertical light pipe",
+  "mat": "led_white"
+ },
+ {
+  "name": "headlight_R_amber_marker",
+  "group": "headlights",
+  "explode": [
+   0.52,
+   -0.22,
+   0.14
+  ],
+  "desc": "Amber side-marker / turn-signal light pipe",
+  "mat": "lens_amber"
+ },
+ {
+  "name": "headlight_R_optics",
+  "group": "headlights",
+  "explode": [
+   0.52,
+   -0.22,
+   0.14
+  ],
+  "desc": "Matrix-LED projector reflector dishes and chrome bezel rings (2x)",
+  "mat": "chrome"
+ },
+ {
+  "name": "headlight_R_projector_lenses",
+  "group": "headlights",
+  "explode": [
+   0.52,
+   -0.22,
+   0.14
+  ],
+  "desc": "Projector lens elements, dark optical glass (2x)",
+  "mat": "projector"
+ },
+ {
+  "name": "headlight_R_bracket",
+  "group": "headlights",
+  "explode": [
+   0.28600000000000003,
+   -0.12100000000000001,
+   0.07700000000000001
+  ],
+  "desc": "Headlamp carrier bracket (3-point mount)",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "rear_bumper_fascia",
+  "group": "rear_bumper",
+  "explode": [
+   -0.78,
+   0.0,
+   -0.04
+  ],
+  "desc": "Rear bumper fascia / energy-absorbing cover, painted, wraps around rear corners",
+  "mat": "paint"
+ },
+ {
+  "name": "rear_tail_panel",
+  "group": "liftgate",
+  "explode": [
+   -0.5,
+   0.0,
+   0.46
+  ],
+  "desc": "Rear tail panel below the light bar (liftgate outer skin return)",
+  "mat": "paint"
+ },
+ {
+  "name": "rear_diffuser",
+  "group": "rear_bumper",
+  "explode": [
+   -0.78,
+   0.0,
+   -0.04
+  ],
+  "desc": "Rear lower diffuser, textured satin black",
+  "mat": "trim_black"
+ },
+ {
+  "name": "rear_diffuser_fins",
+  "group": "rear_bumper",
+  "explode": [
+   -0.78,
+   0.0,
+   -0.04
+  ],
+  "desc": "6 vertical diffuser strakes",
+  "mat": "trim_black"
+ },
+ {
+  "name": "rear_bumper_chrome_trim",
+  "group": "rear_bumper",
+  "explode": [
+   -0.78,
+   0.0,
+   -0.04
+  ],
+  "desc": "Chrome rear bumper accents (diffuser brow + reflector surrounds)",
+  "mat": "chrome"
+ },
+ {
+  "name": "rear_reflectors",
+  "group": "rear_bumper",
+  "explode": [
+   -0.78,
+   0.0,
+   -0.04
+  ],
+  "desc": "Left/right rear fog reflectors, red",
+  "mat": "lens_red"
+ },
+ {
+  "name": "rear_ultrasonic_sensors",
+  "group": "rear_bumper",
+  "explode": [
+   -0.78,
+   0.0,
+   -0.04
+  ],
+  "desc": "6x rear ultrasonic parking sensors",
+  "mat": "dark_chrome"
+ },
+ {
+  "name": "rear_tow_cover",
+  "group": "rear_bumper",
+  "explode": [
+   -0.78,
+   0.0,
+   -0.04
+  ],
+  "desc": "Tow-eye cover, right lower bumper",
+  "mat": "paint"
+ },
+ {
+  "name": "liftgate_frit",
+  "group": "liftgate",
+  "explode": [
+   -0.5,
+   0.0,
+   0.46
+  ],
+  "desc": "Liftgate glass ceramic frit band",
+  "mat": "trim_black"
+ },
+ {
+  "name": "liftgate_glass",
+  "group": "liftgate",
+  "explode": [
+   -0.5,
+   0.0,
+   0.46
+  ],
+  "desc": "Liftgate laminated privacy glass",
+  "mat": "glass_dark"
+ },
+ {
+  "name": "rear_spoiler",
+  "group": "liftgate_trim",
+  "explode": [
+   -0.64,
+   0.0,
+   0.52
+  ],
+  "desc": "Active rear spoiler, painted, span 1.45 m, retractable at speed",
+  "mat": "paint"
+ },
+ {
+  "name": "rear_spoiler_actuators",
+  "group": "liftgate_trim",
+  "explode": [
+   -0.64,
+   0.0,
+   0.52
+  ],
+  "desc": "Spoiler deployment actuators (2x) and mounting brackets",
+  "mat": "inverter"
+ },
+ {
+  "name": "rear_chmsl",
+  "group": "liftgate_trim",
+  "explode": [
+   -0.64,
+   0.0,
+   0.52
+  ],
+  "desc": "High-mounted stop lamp (CHMSL) integrated into spoiler lip",
+  "mat": "led_red"
+ },
+ {
+  "name": "rear_light_bar",
+  "group": "liftgate_trim",
+  "explode": [
+   -0.64,
+   0.0,
+   0.52
+  ],
+  "desc": "Full-width gloss-black rear applique / light bar between tail lamps",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "rear_tesla_wordmark",
+  "group": "liftgate_trim",
+  "explode": [
+   -0.64,
+   0.0,
+   0.52
+  ],
+  "desc": "T E S L A chrome wordmark on rear light bar",
+  "mat": "chrome"
+ },
+ {
+  "name": "rear_t_emblem",
+  "group": "liftgate",
+  "explode": [
+   -0.5,
+   0.0,
+   0.46
+  ],
+  "desc": "Tesla T emblem, chrome, on liftgate above light bar",
+  "mat": "chrome"
+ },
+ {
+  "name": "rear_plaid_badge",
+  "group": "liftgate",
+  "explode": [
+   -0.5,
+   0.0,
+   0.46
+  ],
+  "desc": "PLAID chrome badge with underline, left tailgate",
+  "mat": "chrome"
+ },
+ {
+  "name": "rear_plate_recess",
+  "group": "liftgate_trim",
+  "explode": [
+   -0.64,
+   0.0,
+   0.52
+  ],
+  "desc": "License plate recess, gloss black",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "rear_license_plate",
+  "group": "liftgate_trim",
+  "explode": [
+   -0.64,
+   0.0,
+   0.52
+  ],
+  "desc": "US rear license plate 305 x 152 mm, white",
+  "mat": "plate_white"
+ },
+ {
+  "name": "rear_plate_frame",
+  "group": "liftgate_trim",
+  "explode": [
+   -0.64,
+   0.0,
+   0.52
+  ],
+  "desc": "License plate frame, gloss black",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "rear_plate_lettering",
+  "group": "liftgate_trim",
+  "explode": [
+   -0.64,
+   0.0,
+   0.52
+  ],
+  "desc": "Embossed plate lettering MODEL X / PLAID",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "rear_camera",
+  "group": "liftgate_trim",
+  "explode": [
+   -0.64,
+   0.0,
+   0.52
+  ],
+  "desc": "Rear-view Autopilot camera with chrome bezel",
+  "mat": "projector"
+ },
+ {
+  "name": "taillight_L_housing",
+  "group": "taillights",
+  "explode": [
+   -0.44,
+   0.22,
+   0.15
+  ],
+  "desc": "Rear lamp black housing, wraps around quarter panel",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "taillight_L_lens",
+  "group": "taillights",
+  "explode": [
+   -0.44,
+   0.22,
+   0.15
+  ],
+  "desc": "Tail lamp outer red polycarbonate lens, wraparound boomerang",
+  "mat": "lens_red"
+ },
+ {
+  "name": "taillight_L_led",
+  "group": "taillights",
+  "explode": [
+   -0.44,
+   0.22,
+   0.15
+  ],
+  "desc": "Tail lamp LED blades: upper/lower lines + outer C-loop",
+  "mat": "led_red"
+ },
+ {
+  "name": "taillight_L_reverse",
+  "group": "taillights",
+  "explode": [
+   -0.44,
+   0.22,
+   0.15
+  ],
+  "desc": "Reversing lamp LED strip (white), inner lower section",
+  "mat": "led_white"
+ },
+ {
+  "name": "taillight_L_turn",
+  "group": "taillights",
+  "explode": [
+   -0.44,
+   0.22,
+   0.15
+  ],
+  "desc": "Rear turn signal segment (amber), outer upper",
+  "mat": "lens_amber"
+ },
+ {
+  "name": "taillight_L_reflectors",
+  "group": "taillights",
+  "explode": [
+   -0.44,
+   0.22,
+   0.15
+  ],
+  "desc": "Rear lamp internal reflector ribs (5x)",
+  "mat": "chrome"
+ },
+ {
+  "name": "taillight_L_mounting_nuts",
+  "group": "taillights",
+  "explode": [
+   -0.28600000000000003,
+   0.14300000000000002,
+   0.0975
+  ],
+  "desc": "Tail lamp mounting stud / nut",
+  "mat": "zinc"
+ },
+ {
+  "name": "taillight_R_housing",
+  "group": "taillights",
+  "explode": [
+   -0.44,
+   -0.22,
+   0.15
+  ],
+  "desc": "Rear lamp black housing, wraps around quarter panel",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "taillight_R_lens",
+  "group": "taillights",
+  "explode": [
+   -0.44,
+   -0.22,
+   0.15
+  ],
+  "desc": "Tail lamp outer red polycarbonate lens, wraparound boomerang",
+  "mat": "lens_red"
+ },
+ {
+  "name": "taillight_R_led",
+  "group": "taillights",
+  "explode": [
+   -0.44,
+   -0.22,
+   0.15
+  ],
+  "desc": "Tail lamp LED blades: upper/lower lines + outer C-loop",
+  "mat": "led_red"
+ },
+ {
+  "name": "taillight_R_reverse",
+  "group": "taillights",
+  "explode": [
+   -0.44,
+   -0.22,
+   0.15
+  ],
+  "desc": "Reversing lamp LED strip (white), inner lower section",
+  "mat": "led_white"
+ },
+ {
+  "name": "taillight_R_turn",
+  "group": "taillights",
+  "explode": [
+   -0.44,
+   -0.22,
+   0.15
+  ],
+  "desc": "Rear turn signal segment (amber), outer upper",
+  "mat": "lens_amber"
+ },
+ {
+  "name": "taillight_R_reflectors",
+  "group": "taillights",
+  "explode": [
+   -0.44,
+   -0.22,
+   0.15
+  ],
+  "desc": "Rear lamp internal reflector ribs (5x)",
+  "mat": "chrome"
+ },
+ {
+  "name": "taillight_R_mounting_nuts",
+  "group": "taillights",
+  "explode": [
+   -0.28600000000000003,
+   -0.14300000000000002,
+   0.0975
+  ],
+  "desc": "Tail lamp mounting stud / nut",
+  "mat": "zinc"
+ },
+ {
+  "name": "wheelhouse_liner_FL",
+  "group": "trim",
+  "explode": [
+   0.06,
+   0.24,
+   0.02
+  ],
+  "desc": "Front wheel-house liner, L, moulded sound-absorbing polymer",
+  "mat": "plastic_tex"
+ },
+ {
+  "name": "wheel_arch_trim_FL",
+  "group": "trim",
+  "explode": [
+   0.06,
+   0.24,
+   0.02
+  ],
+  "desc": "Front wheel-arch lip moulding, satin black, L",
+  "mat": "trim_black"
+ },
+ {
+  "name": "wheel_arch_clips_FL",
+  "group": "trim",
+  "explode": [
+   0.06,
+   0.24,
+   0.02
+  ],
+  "desc": "Wheel-arch moulding retainer clips (8x), FL",
+  "mat": "trim_black"
+ },
+ {
+  "name": "wheelhouse_liner_FR",
+  "group": "trim",
+  "explode": [
+   0.06,
+   -0.24,
+   0.02
+  ],
+  "desc": "Front wheel-house liner, R, moulded sound-absorbing polymer",
+  "mat": "plastic_tex"
+ },
+ {
+  "name": "wheel_arch_trim_FR",
+  "group": "trim",
+  "explode": [
+   0.06,
+   -0.24,
+   0.02
+  ],
+  "desc": "Front wheel-arch lip moulding, satin black, R",
+  "mat": "trim_black"
+ },
+ {
+  "name": "wheel_arch_clips_FR",
+  "group": "trim",
+  "explode": [
+   0.06,
+   -0.24,
+   0.02
+  ],
+  "desc": "Wheel-arch moulding retainer clips (8x), FR",
+  "mat": "trim_black"
+ },
+ {
+  "name": "wheelhouse_liner_RL",
+  "group": "trim",
+  "explode": [
+   -0.06,
+   0.24,
+   0.02
+  ],
+  "desc": "Rear wheel-house liner, L, moulded sound-absorbing polymer",
+  "mat": "plastic_tex"
+ },
+ {
+  "name": "wheel_arch_trim_RL",
+  "group": "trim",
+  "explode": [
+   -0.06,
+   0.24,
+   0.02
+  ],
+  "desc": "Rear wheel-arch lip moulding, satin black, L",
+  "mat": "trim_black"
+ },
+ {
+  "name": "wheel_arch_clips_RL",
+  "group": "trim",
+  "explode": [
+   -0.06,
+   0.24,
+   0.02
+  ],
+  "desc": "Wheel-arch moulding retainer clips (8x), RL",
+  "mat": "trim_black"
+ },
+ {
+  "name": "wheelhouse_liner_RR",
+  "group": "trim",
+  "explode": [
+   -0.06,
+   -0.24,
+   0.02
+  ],
+  "desc": "Rear wheel-house liner, R, moulded sound-absorbing polymer",
+  "mat": "plastic_tex"
+ },
+ {
+  "name": "wheel_arch_trim_RR",
+  "group": "trim",
+  "explode": [
+   -0.06,
+   -0.24,
+   0.02
+  ],
+  "desc": "Rear wheel-arch lip moulding, satin black, R",
+  "mat": "trim_black"
+ },
+ {
+  "name": "wheel_arch_clips_RR",
+  "group": "trim",
+  "explode": [
+   -0.06,
+   -0.24,
+   0.02
+  ],
+  "desc": "Wheel-arch moulding retainer clips (8x), RR",
+  "mat": "trim_black"
+ },
+ {
+  "name": "rocker_trim_L",
+  "group": "trim",
+  "explode": [
+   0.0,
+   0.24,
+   -0.08
+  ],
+  "desc": "Side sill / rocker moulding, satin black, L",
+  "mat": "trim_black"
+ },
+ {
+  "name": "door_front_L_handle_recess",
+  "group": "front_doors",
+  "explode": [
+   0.08,
+   0.62,
+   0.04
+  ],
+  "desc": "Flush door handle recess, gloss black",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "door_front_L_handle",
+  "group": "front_doors",
+  "explode": [
+   0.08,
+   0.62,
+   0.04
+  ],
+  "desc": "Electrically presenting flush door handle (front), dark chrome",
+  "mat": "dark_chrome"
+ },
+ {
+  "name": "door_rear_lower_L_handle_recess",
+  "group": "rear_doors",
+  "explode": [
+   -0.04,
+   0.66,
+   0.02
+  ],
+  "desc": "Flush door handle recess for falcon-wing lower door, gloss black",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "door_rear_lower_L_handle",
+  "group": "rear_doors",
+  "explode": [
+   -0.04,
+   0.66,
+   0.02
+  ],
+  "desc": "Electrically presenting flush handle for falcon-wing door, dark chrome",
+  "mat": "dark_chrome"
+ },
+ {
+  "name": "rocker_trim_R",
+  "group": "trim",
+  "explode": [
+   0.0,
+   -0.24,
+   -0.08
+  ],
+  "desc": "Side sill / rocker moulding, satin black, R",
+  "mat": "trim_black"
+ },
+ {
+  "name": "door_front_R_handle_recess",
+  "group": "front_doors",
+  "explode": [
+   0.08,
+   -0.62,
+   0.04
+  ],
+  "desc": "Flush door handle recess, gloss black",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "door_front_R_handle",
+  "group": "front_doors",
+  "explode": [
+   0.08,
+   -0.62,
+   0.04
+  ],
+  "desc": "Electrically presenting flush door handle (front), dark chrome",
+  "mat": "dark_chrome"
+ },
+ {
+  "name": "door_rear_lower_R_handle_recess",
+  "group": "rear_doors",
+  "explode": [
+   -0.04,
+   -0.66,
+   0.02
+  ],
+  "desc": "Flush door handle recess for falcon-wing lower door, gloss black",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "door_rear_lower_R_handle",
+  "group": "rear_doors",
+  "explode": [
+   -0.04,
+   -0.66,
+   0.02
+  ],
+  "desc": "Electrically presenting flush handle for falcon-wing door, dark chrome",
+  "mat": "dark_chrome"
+ },
+ {
+  "name": "mirror_L_housing",
+  "group": "trim",
+  "explode": [
+   0.04,
+   0.32,
+   0.06
+  ],
+  "desc": "Exterior mirror housing / cap, painted, L",
+  "mat": "paint"
+ },
+ {
+  "name": "mirror_L_glass",
+  "group": "trim",
+  "explode": [
+   0.04,
+   0.32,
+   0.06
+  ],
+  "desc": "Heated auto-dimming mirror glass with blind-spot LED, L",
+  "mat": "mirror_glass"
+ },
+ {
+  "name": "mirror_L_base",
+  "group": "trim",
+  "explode": [
+   0.04,
+   0.32,
+   0.06
+  ],
+  "desc": "Mirror sail / mounting base and arm, L",
+  "mat": "trim_black"
+ },
+ {
+  "name": "mirror_L_turn_signal",
+  "group": "trim",
+  "explode": [
+   0.04,
+   0.32,
+   0.06
+  ],
+  "desc": "Mirror-integrated LED turn signal strip, L",
+  "mat": "led_soft"
+ },
+ {
+  "name": "mirror_L_camera",
+  "group": "trim",
+  "explode": [
+   0.04,
+   0.32,
+   0.06
+  ],
+  "desc": "Side repeater / Autopilot camera in mirror base, L",
+  "mat": "projector"
+ },
+ {
+  "name": "mirror_R_housing",
+  "group": "trim",
+  "explode": [
+   0.04,
+   -0.32,
+   0.06
+  ],
+  "desc": "Exterior mirror housing / cap, painted, R",
+  "mat": "paint"
+ },
+ {
+  "name": "mirror_R_glass",
+  "group": "trim",
+  "explode": [
+   0.04,
+   -0.32,
+   0.06
+  ],
+  "desc": "Heated auto-dimming mirror glass with blind-spot LED, R",
+  "mat": "mirror_glass"
+ },
+ {
+  "name": "mirror_R_base",
+  "group": "trim",
+  "explode": [
+   0.04,
+   -0.32,
+   0.06
+  ],
+  "desc": "Mirror sail / mounting base and arm, R",
+  "mat": "trim_black"
+ },
+ {
+  "name": "mirror_R_turn_signal",
+  "group": "trim",
+  "explode": [
+   0.04,
+   -0.32,
+   0.06
+  ],
+  "desc": "Mirror-integrated LED turn signal strip, R",
+  "mat": "led_soft"
+ },
+ {
+  "name": "mirror_R_camera",
+  "group": "trim",
+  "explode": [
+   0.04,
+   -0.32,
+   0.06
+  ],
+  "desc": "Side repeater / Autopilot camera in mirror base, R",
+  "mat": "projector"
+ },
+ {
+  "name": "wipers_blades",
+  "group": "trim",
+  "explode": [
+   0.16,
+   0.0,
+   0.5
+  ],
+  "desc": "Twin beam wiper blades with spoiler, parked",
+  "mat": "rubber"
+ },
+ {
+  "name": "wipers_arms",
+  "group": "trim",
+  "explode": [
+   0.16,
+   0.0,
+   0.5
+  ],
+  "desc": "Wiper arms and articulation joints (2x)",
+  "mat": "trim_black"
+ },
+ {
+  "name": "wipers_pivots",
+  "group": "trim",
+  "explode": [
+   0.16,
+   0.0,
+   0.5
+  ],
+  "desc": "Wiper pivot shafts and caps",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "charge_port_socket",
+  "group": "charge_port",
+  "explode": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "desc": "CCS2 / Tesla charge port socket surround, left rear quarter (behind flap)",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "charge_port_socket_face",
+  "group": "charge_port",
+  "explode": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "desc": "Charge port socket face, black polymer",
+  "mat": "plastic"
+ },
+ {
+  "name": "charge_port_pins",
+  "group": "charge_port",
+  "explode": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "desc": "Charge port terminals: 2x DC, 3x AC, 2x signal pins (copper alloy)",
+  "mat": "copper"
+ },
+ {
+  "name": "charge_port_flap",
+  "group": "charge_port",
+  "explode": [
+   0.0,
+   0.34,
+   0.06
+  ],
+  "desc": "Charge port flap / door, painted, left rear quarter",
+  "mat": "paint"
+ },
+ {
+  "name": "charge_port_hinge",
+  "group": "charge_port",
+  "explode": [
+   0.0,
+   0.34,
+   0.06
+  ],
+  "desc": "Charge port flap hinge",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "fender_vent_L",
+  "group": "trim",
+  "explode": [
+   0.48,
+   0.0,
+   -0.04
+  ],
+  "desc": "Front fender side repeater / camera housing trim, gloss black, L",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "fender_camera_L",
+  "group": "trim",
+  "explode": [
+   0.48,
+   0.0,
+   -0.04
+  ],
+  "desc": "Side Autopilot camera with bezel, L",
+  "mat": "projector"
+ },
+ {
+  "name": "fender_T_badge_L",
+  "group": "trim",
+  "explode": [
+   0.48,
+   0.0,
+   -0.04
+  ],
+  "desc": "Tesla T fender badge, chrome, L",
+  "mat": "chrome"
+ },
+ {
+  "name": "fender_vent_R",
+  "group": "trim",
+  "explode": [
+   0.48,
+   -0.0,
+   -0.04
+  ],
+  "desc": "Front fender side repeater / camera housing trim, gloss black, R",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "fender_camera_R",
+  "group": "trim",
+  "explode": [
+   0.48,
+   -0.0,
+   -0.04
+  ],
+  "desc": "Side Autopilot camera with bezel, R",
+  "mat": "projector"
+ },
+ {
+  "name": "fender_T_badge_R",
+  "group": "trim",
+  "explode": [
+   0.48,
+   -0.0,
+   -0.04
+  ],
+  "desc": "Tesla T fender badge, chrome, R",
+  "mat": "chrome"
+ },
+ {
+  "name": "drive_rear_L_motor_housing",
+  "group": "drive_units",
+  "explode": [
+   -0.88,
+   0.27,
+   -0.48000000000000004
+  ],
+  "desc": "Rear-left Plaid drive unit: cast-aluminium motor housing / liquid-cooled stator jacket with cooling ribs and end bells",
+  "mat": "motor_alu"
+ },
+ {
+  "name": "drive_rear_L_stator_core",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   0.22,
+   -0.56
+  ],
+  "desc": "Rear-left Plaid drive unit: laminated silicon-steel stator core",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "drive_rear_L_stator_windings",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   0.22,
+   -0.56
+  ],
+  "desc": "Rear-left Plaid drive unit: copper hairpin stator windings, 3-phase, 12 slots visible (end turns)",
+  "mat": "stator_copper"
+ },
+ {
+  "name": "drive_rear_L_rotor_carbon_sleeve",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   0.22,
+   -0.56
+  ],
+  "desc": "Rear-left Plaid drive unit: permanent-magnet rotor with carbon-fibre sleeve, shaft and end rings",
+  "mat": "carbon_sleeve"
+ },
+ {
+  "name": "drive_rear_L_rotor_bearings",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   0.22,
+   -0.56
+  ],
+  "desc": "Rear-left Plaid drive unit: rotor ball bearings (2x)",
+  "mat": "brushed_steel"
+ },
+ {
+  "name": "drive_rear_L_motor_through_bolts",
+  "group": "drive_units",
+  "explode": [
+   -0.88,
+   0.27,
+   -0.48000000000000004
+  ],
+  "desc": "Rear-left Plaid drive unit: 8x motor housing through-bolts (M8 x 300 hex flange)",
+  "mat": "zinc"
+ },
+ {
+  "name": "drive_rear_L_inverter_housing",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   0.22,
+   -0.56
+  ],
+  "desc": "Rear-left Plaid drive unit: variable-frequency inverter cast housing, mounts on motor/gearbox",
+  "mat": "inverter"
+ },
+ {
+  "name": "drive_rear_L_inverter_hv_connectors",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   0.22,
+   -0.56
+  ],
+  "desc": "Rear-left Plaid drive unit: 3x high-voltage phase connectors (orange) on inverter front face",
+  "mat": "hv_connector"
+ },
+ {
+  "name": "drive_rear_L_inverter_pcb",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   0.22,
+   -0.56
+  ],
+  "desc": "Rear-left Plaid drive unit: inverter gate-driver / control PCB",
+  "mat": "pcb_green"
+ },
+ {
+  "name": "drive_rear_L_inverter_capacitors",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   0.22,
+   -0.56
+  ],
+  "desc": "Rear-left Plaid drive unit: 6x DC-link film/electrolytic capacitors on inverter PCB",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "drive_rear_L_inverter_busbars",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   0.22,
+   -0.56
+  ],
+  "desc": "Rear-left Plaid drive unit: 3-phase copper busbars (AC output to stator)",
+  "mat": "copper"
+ },
+ {
+  "name": "drive_rear_L_inverter_lid",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   0.22,
+   -0.42000000000000004
+  ],
+  "desc": "Rear-left Plaid drive unit: inverter cover / lid with cooling fins and gasket",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "drive_rear_L_inverter_lid_bolts",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   0.22,
+   -0.42000000000000004
+  ],
+  "desc": "Rear-left Plaid drive unit: inverter lid perimeter bolts (20x M5)",
+  "mat": "zinc"
+ },
+ {
+  "name": "drive_rear_L_gearbox_housing",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   0.22,
+   -0.56
+  ],
+  "desc": "Rear-left Plaid drive unit: single-speed reduction gearbox housing (7.56:1 front / 7.56:1 rear Plaid), ribbed casting, integrated with motor",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "drive_rear_L_gearbox_cover",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   0.39,
+   -0.56
+  ],
+  "desc": "Rear-left Plaid drive unit: gearbox end cover with bearing retainer, ribbed, slides off in exploded view",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "drive_rear_L_gearbox_cover_bolts",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   0.39,
+   -0.56
+  ],
+  "desc": "Rear-left Plaid drive unit: gearbox cover bolts (8x M8 hex flange)",
+  "mat": "zinc"
+ },
+ {
+  "name": "drive_rear_L_gearset",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   0.22,
+   -0.56
+  ],
+  "desc": "Rear-left Plaid drive unit: reduction gearset: 14-tooth pinion, 36-tooth output gear, open differential case (ratio 7.56:1)",
+  "mat": "brushed_steel"
+ },
+ {
+  "name": "drive_rear_L_output_flange",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   0.22,
+   -0.56
+  ],
+  "desc": "Rear-left Plaid drive unit: output flange to halfshaft (CV joint interface) with 6 flange bolts",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "drive_rear_L_oil_pump",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   0.22,
+   -0.56
+  ],
+  "desc": "Rear-left Plaid drive unit: electric gearbox oil pump and pickup tube",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "drive_rear_L_heat_exchanger",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   0.22,
+   -0.56
+  ],
+  "desc": "Rear-left Plaid drive unit: gearbox oil / coolant heat exchanger plate",
+  "mat": "brushed_steel"
+ },
+ {
+  "name": "drive_rear_R_motor_housing",
+  "group": "drive_units",
+  "explode": [
+   -0.88,
+   -0.009999999999999995,
+   -0.48000000000000004
+  ],
+  "desc": "Rear-right Plaid drive unit: cast-aluminium motor housing / liquid-cooled stator jacket with cooling ribs and end bells",
+  "mat": "motor_alu"
+ },
+ {
+  "name": "drive_rear_R_stator_core",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   -0.06,
+   -0.56
+  ],
+  "desc": "Rear-right Plaid drive unit: laminated silicon-steel stator core",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "drive_rear_R_stator_windings",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   -0.06,
+   -0.56
+  ],
+  "desc": "Rear-right Plaid drive unit: copper hairpin stator windings, 3-phase, 12 slots visible (end turns)",
+  "mat": "stator_copper"
+ },
+ {
+  "name": "drive_rear_R_rotor_carbon_sleeve",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   -0.06,
+   -0.56
+  ],
+  "desc": "Rear-right Plaid drive unit: permanent-magnet rotor with carbon-fibre sleeve, shaft and end rings",
+  "mat": "carbon_sleeve"
+ },
+ {
+  "name": "drive_rear_R_rotor_bearings",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   -0.06,
+   -0.56
+  ],
+  "desc": "Rear-right Plaid drive unit: rotor ball bearings (2x)",
+  "mat": "brushed_steel"
+ },
+ {
+  "name": "drive_rear_R_motor_through_bolts",
+  "group": "drive_units",
+  "explode": [
+   -0.88,
+   -0.009999999999999995,
+   -0.48000000000000004
+  ],
+  "desc": "Rear-right Plaid drive unit: 8x motor housing through-bolts (M8 x 300 hex flange)",
+  "mat": "zinc"
+ },
+ {
+  "name": "drive_rear_R_inverter_housing",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   -0.06,
+   -0.56
+  ],
+  "desc": "Rear-right Plaid drive unit: variable-frequency inverter cast housing, mounts on motor/gearbox",
+  "mat": "inverter"
+ },
+ {
+  "name": "drive_rear_R_inverter_hv_connectors",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   -0.06,
+   -0.56
+  ],
+  "desc": "Rear-right Plaid drive unit: 3x high-voltage phase connectors (orange) on inverter front face",
+  "mat": "hv_connector"
+ },
+ {
+  "name": "drive_rear_R_inverter_pcb",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   -0.06,
+   -0.56
+  ],
+  "desc": "Rear-right Plaid drive unit: inverter gate-driver / control PCB",
+  "mat": "pcb_green"
+ },
+ {
+  "name": "drive_rear_R_inverter_capacitors",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   -0.06,
+   -0.56
+  ],
+  "desc": "Rear-right Plaid drive unit: 6x DC-link film/electrolytic capacitors on inverter PCB",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "drive_rear_R_inverter_busbars",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   -0.06,
+   -0.56
+  ],
+  "desc": "Rear-right Plaid drive unit: 3-phase copper busbars (AC output to stator)",
+  "mat": "copper"
+ },
+ {
+  "name": "drive_rear_R_inverter_lid",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   -0.06,
+   -0.42000000000000004
+  ],
+  "desc": "Rear-right Plaid drive unit: inverter cover / lid with cooling fins and gasket",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "drive_rear_R_inverter_lid_bolts",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   -0.06,
+   -0.42000000000000004
+  ],
+  "desc": "Rear-right Plaid drive unit: inverter lid perimeter bolts (20x M5)",
+  "mat": "zinc"
+ },
+ {
+  "name": "drive_rear_R_gearbox_housing",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   -0.06,
+   -0.56
+  ],
+  "desc": "Rear-right Plaid drive unit: single-speed reduction gearbox housing (7.56:1 front / 7.56:1 rear Plaid), ribbed casting, integrated with motor",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "drive_rear_R_gearbox_cover",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   -0.23,
+   -0.56
+  ],
+  "desc": "Rear-right Plaid drive unit: gearbox end cover with bearing retainer, ribbed, slides off in exploded view",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "drive_rear_R_gearbox_cover_bolts",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   -0.23,
+   -0.56
+  ],
+  "desc": "Rear-right Plaid drive unit: gearbox cover bolts (8x M8 hex flange)",
+  "mat": "zinc"
+ },
+ {
+  "name": "drive_rear_R_gearset",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   -0.06,
+   -0.56
+  ],
+  "desc": "Rear-right Plaid drive unit: reduction gearset: 14-tooth pinion, 36-tooth output gear, open differential case (ratio 7.56:1)",
+  "mat": "brushed_steel"
+ },
+ {
+  "name": "drive_rear_R_output_flange",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   -0.06,
+   -0.56
+  ],
+  "desc": "Rear-right Plaid drive unit: output flange to halfshaft (CV joint interface) with 6 flange bolts",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "drive_rear_R_oil_pump",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   -0.06,
+   -0.56
+  ],
+  "desc": "Rear-right Plaid drive unit: electric gearbox oil pump and pickup tube",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "drive_rear_R_heat_exchanger",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   -0.06,
+   -0.56
+  ],
+  "desc": "Rear-right Plaid drive unit: gearbox oil / coolant heat exchanger plate",
+  "mat": "brushed_steel"
+ },
+ {
+  "name": "drive_front_motor_housing",
+  "group": "drive_units",
+  "explode": [
+   0.0,
+   -0.51,
+   -0.44
+  ],
+  "desc": "Front drive unit: cast-aluminium motor housing / liquid-cooled stator jacket with cooling ribs and end bells",
+  "mat": "motor_alu"
+ },
+ {
+  "name": "drive_front_stator_core",
+  "group": "drive_units",
+  "explode": [
+   0.26,
+   -0.56,
+   -0.52
+  ],
+  "desc": "Front drive unit: laminated silicon-steel stator core",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "drive_front_stator_windings",
+  "group": "drive_units",
+  "explode": [
+   0.26,
+   -0.56,
+   -0.52
+  ],
+  "desc": "Front drive unit: copper hairpin stator windings, 3-phase, 12 slots visible (end turns)",
+  "mat": "stator_copper"
+ },
+ {
+  "name": "drive_front_rotor_carbon_sleeve",
+  "group": "drive_units",
+  "explode": [
+   0.26,
+   -0.56,
+   -0.52
+  ],
+  "desc": "Front drive unit: permanent-magnet rotor with carbon-fibre sleeve, shaft and end rings",
+  "mat": "carbon_sleeve"
+ },
+ {
+  "name": "drive_front_rotor_bearings",
+  "group": "drive_units",
+  "explode": [
+   0.26,
+   -0.56,
+   -0.52
+  ],
+  "desc": "Front drive unit: rotor ball bearings (2x)",
+  "mat": "brushed_steel"
+ },
+ {
+  "name": "drive_front_motor_through_bolts",
+  "group": "drive_units",
+  "explode": [
+   0.0,
+   -0.51,
+   -0.44
+  ],
+  "desc": "Front drive unit: 8x motor housing through-bolts (M8 x 300 hex flange)",
+  "mat": "zinc"
+ },
+ {
+  "name": "drive_front_inverter_housing",
+  "group": "drive_units",
+  "explode": [
+   0.26,
+   -0.56,
+   -0.52
+  ],
+  "desc": "Front drive unit: variable-frequency inverter cast housing, mounts on motor/gearbox",
+  "mat": "inverter"
+ },
+ {
+  "name": "drive_front_inverter_hv_connectors",
+  "group": "drive_units",
+  "explode": [
+   0.26,
+   -0.56,
+   -0.52
+  ],
+  "desc": "Front drive unit: 3x high-voltage phase connectors (orange) on inverter front face",
+  "mat": "hv_connector"
+ },
+ {
+  "name": "drive_front_inverter_pcb",
+  "group": "drive_units",
+  "explode": [
+   0.26,
+   -0.56,
+   -0.52
+  ],
+  "desc": "Front drive unit: inverter gate-driver / control PCB",
+  "mat": "pcb_green"
+ },
+ {
+  "name": "drive_front_inverter_capacitors",
+  "group": "drive_units",
+  "explode": [
+   0.26,
+   -0.56,
+   -0.52
+  ],
+  "desc": "Front drive unit: 6x DC-link film/electrolytic capacitors on inverter PCB",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "drive_front_inverter_busbars",
+  "group": "drive_units",
+  "explode": [
+   0.26,
+   -0.56,
+   -0.52
+  ],
+  "desc": "Front drive unit: 3-phase copper busbars (AC output to stator)",
+  "mat": "copper"
+ },
+ {
+  "name": "drive_front_inverter_lid",
+  "group": "drive_units",
+  "explode": [
+   0.26,
+   -0.56,
+   -0.38
+  ],
+  "desc": "Front drive unit: inverter cover / lid with cooling fins and gasket",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "drive_front_inverter_lid_bolts",
+  "group": "drive_units",
+  "explode": [
+   0.26,
+   -0.56,
+   -0.38
+  ],
+  "desc": "Front drive unit: inverter lid perimeter bolts (20x M5)",
+  "mat": "zinc"
+ },
+ {
+  "name": "drive_front_gearbox_housing",
+  "group": "drive_units",
+  "explode": [
+   0.26,
+   -0.56,
+   -0.52
+  ],
+  "desc": "Front drive unit: single-speed reduction gearbox housing (7.56:1 front / 7.56:1 rear Plaid), ribbed casting, integrated with motor",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "drive_front_gearbox_cover",
+  "group": "drive_units",
+  "explode": [
+   0.26,
+   -0.39,
+   -0.52
+  ],
+  "desc": "Front drive unit: gearbox end cover with bearing retainer, ribbed, slides off in exploded view",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "drive_front_gearbox_cover_bolts",
+  "group": "drive_units",
+  "explode": [
+   0.26,
+   -0.39,
+   -0.52
+  ],
+  "desc": "Front drive unit: gearbox cover bolts (8x M8 hex flange)",
+  "mat": "zinc"
+ },
+ {
+  "name": "drive_front_gearset",
+  "group": "drive_units",
+  "explode": [
+   0.26,
+   -0.56,
+   -0.52
+  ],
+  "desc": "Front drive unit: reduction gearset: 14-tooth pinion, 36-tooth output gear, open differential case (ratio 7.56:1)",
+  "mat": "brushed_steel"
+ },
+ {
+  "name": "drive_front_output_flange",
+  "group": "drive_units",
+  "explode": [
+   0.26,
+   -0.56,
+   -0.52
+  ],
+  "desc": "Front drive unit: output flange to halfshaft (CV joint interface) with 6 flange bolts",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "drive_front_oil_pump",
+  "group": "drive_units",
+  "explode": [
+   0.26,
+   -0.56,
+   -0.52
+  ],
+  "desc": "Front drive unit: electric gearbox oil pump and pickup tube",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "drive_front_heat_exchanger",
+  "group": "drive_units",
+  "explode": [
+   0.26,
+   -0.56,
+   -0.52
+  ],
+  "desc": "Front drive unit: gearbox oil / coolant heat exchanger plate",
+  "mat": "brushed_steel"
+ },
+ {
+  "name": "halfshaft_rear_L_shaft",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   0.22,
+   -0.56
+  ],
+  "desc": "Rear LH halfshaft with CV joint inner races",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "halfshaft_rear_L_cv_boots",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   0.22,
+   -0.56
+  ],
+  "desc": "Rear LH CV joint convoluted rubber boots (inner + outer)",
+  "mat": "rubber"
+ },
+ {
+  "name": "halfshaft_rear_R_shaft",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   -0.06,
+   -0.56
+  ],
+  "desc": "Rear RH halfshaft with CV joint inner races",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "halfshaft_rear_R_cv_boots",
+  "group": "drive_units",
+  "explode": [
+   -0.62,
+   -0.06,
+   -0.56
+  ],
+  "desc": "Rear RH CV joint convoluted rubber boots (inner + outer)",
+  "mat": "rubber"
+ },
+ {
+  "name": "halfshaft_front_L_shaft",
+  "group": "drive_units",
+  "explode": [
+   0.26,
+   -0.5,
+   -0.52
+  ],
+  "desc": "Front LH halfshaft with CV joint inner races",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "halfshaft_front_L_cv_boots",
+  "group": "drive_units",
+  "explode": [
+   0.26,
+   -0.5,
+   -0.52
+  ],
+  "desc": "Front LH CV joint convoluted rubber boots",
+  "mat": "rubber"
+ },
+ {
+  "name": "halfshaft_front_jackshaft",
+  "group": "drive_units",
+  "explode": [
+   0.26,
+   -0.56,
+   -0.52
+  ],
+  "desc": "Front jackshaft (through-housing shaft) transmitting drive to RH wheel",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "halfshaft_front_R_shaft",
+  "group": "drive_units",
+  "explode": [
+   0.26,
+   -0.62,
+   -0.52
+  ],
+  "desc": "Front RH halfshaft with CV joint inner races",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "halfshaft_front_R_cv_boots",
+  "group": "drive_units",
+  "explode": [
+   0.26,
+   -0.62,
+   -0.52
+  ],
+  "desc": "Front RH CV joint convoluted rubber boots",
+  "mat": "rubber"
+ },
+ {
+  "name": "subframe_front",
+  "group": "subframes",
+  "explode": [
+   0.34,
+   0.0,
+   -0.44
+  ],
+  "desc": "Front subframe / drive-unit cradle, cast & extruded aluminium, with diagonal braces",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "subframe_front_bushings",
+  "group": "subframes",
+  "explode": [
+   0.34,
+   0.0,
+   -0.44
+  ],
+  "desc": "Front subframe hydro-bushings (4x), 75 mm",
+  "mat": "bushing"
+ },
+ {
+  "name": "subframe_front_bolts",
+  "group": "subframes",
+  "explode": [
+   0.34,
+   0.0,
+   -0.44
+  ],
+  "desc": "Front subframe mounting bolts (4x M14 flange hex, 175 Nm)",
+  "mat": "zinc"
+ },
+ {
+  "name": "subframe_rear",
+  "group": "subframes",
+  "explode": [
+   -0.34,
+   0.0,
+   -0.46
+  ],
+  "desc": "Rear subframe / Plaid dual-drive-unit cradle, cast aluminium with cross-braces (tow rated 5,000 lb)",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "subframe_rear_bushings",
+  "group": "subframes",
+  "explode": [
+   -0.34,
+   0.0,
+   -0.46
+  ],
+  "desc": "Rear subframe hydro-bushings (4x), 85 mm",
+  "mat": "bushing"
+ },
+ {
+  "name": "subframe_rear_bolts",
+  "group": "subframes",
+  "explode": [
+   -0.34,
+   0.0,
+   -0.46
+  ],
+  "desc": "Rear subframe mounting bolts (4x M14 flange hex)",
+  "mat": "zinc"
+ },
+ {
+  "name": "front_hub_L",
+  "group": "suspension",
+  "explode": [
+   0.05,
+   0.26,
+   -0.06
+  ],
+  "desc": "Front LH steering knuckle / wheel hub carrier (forged aluminium)",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "front_upper_arm_L",
+  "group": "suspension",
+  "explode": [
+   0.05,
+   0.26,
+   -0.06
+  ],
+  "desc": "Front LH upper wishbone / A-arm with ball joint and bushings",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "front_lower_arm_L",
+  "group": "suspension",
+  "explode": [
+   0.05,
+   0.26,
+   -0.06
+  ],
+  "desc": "Front LH lower wishbone / spring link with air-spring seat and ball joint",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "front_strut_L_air_spring",
+  "group": "suspension",
+  "explode": [
+   0.05,
+   0.26,
+   -0.06
+  ],
+  "desc": "front_strut_L: air-spring bellows (5 convolutions, adaptive triple-chamber air suspension)",
+  "mat": "airspring"
+ },
+ {
+  "name": "front_strut_L_damper",
+  "group": "suspension",
+  "explode": [
+   0.05,
+   0.26,
+   -0.06
+  ],
+  "desc": "front_strut_L: adaptive CDC damper body, piston rod, top mount, lower fork",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "front_strut_L_top_mount_nuts",
+  "group": "suspension",
+  "explode": [
+   0.05,
+   0.26,
+   -0.06
+  ],
+  "desc": "front_strut_L: top-mount plate with 3x strut nuts",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "front_knuckle_pinch_bolt_L",
+  "group": "suspension",
+  "explode": [
+   0.05,
+   0.26,
+   -0.06
+  ],
+  "desc": "Front LH lower ball-joint pinch bolt (M10)",
+  "mat": "zinc"
+ },
+ {
+  "name": "front_hub_R",
+  "group": "suspension",
+  "explode": [
+   0.05,
+   -0.26,
+   -0.06
+  ],
+  "desc": "Front RH steering knuckle / wheel hub carrier (forged aluminium)",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "front_upper_arm_R",
+  "group": "suspension",
+  "explode": [
+   0.05,
+   -0.26,
+   -0.06
+  ],
+  "desc": "Front RH upper wishbone / A-arm with ball joint and bushings",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "front_lower_arm_R",
+  "group": "suspension",
+  "explode": [
+   0.05,
+   -0.26,
+   -0.06
+  ],
+  "desc": "Front RH lower wishbone / spring link with air-spring seat and ball joint",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "front_strut_R_air_spring",
+  "group": "suspension",
+  "explode": [
+   0.05,
+   -0.26,
+   -0.06
+  ],
+  "desc": "front_strut_R: air-spring bellows (5 convolutions, adaptive triple-chamber air suspension)",
+  "mat": "airspring"
+ },
+ {
+  "name": "front_strut_R_damper",
+  "group": "suspension",
+  "explode": [
+   0.05,
+   -0.26,
+   -0.06
+  ],
+  "desc": "front_strut_R: adaptive CDC damper body, piston rod, top mount, lower fork",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "front_strut_R_top_mount_nuts",
+  "group": "suspension",
+  "explode": [
+   0.05,
+   -0.26,
+   -0.06
+  ],
+  "desc": "front_strut_R: top-mount plate with 3x strut nuts",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "front_knuckle_pinch_bolt_R",
+  "group": "suspension",
+  "explode": [
+   0.05,
+   -0.26,
+   -0.06
+  ],
+  "desc": "Front RH lower ball-joint pinch bolt (M10)",
+  "mat": "zinc"
+ },
+ {
+  "name": "front_anti_roll_bar",
+  "group": "suspension",
+  "explode": [
+   0.2,
+   0.0,
+   -0.3
+  ],
+  "desc": "Front anti-roll bar (hollow 28 mm equivalent), bushing brackets",
+  "mat": "spring_steel"
+ },
+ {
+  "name": "front_arb_links",
+  "group": "suspension",
+  "explode": [
+   0.2,
+   0.0,
+   -0.3
+  ],
+  "desc": "Front anti-roll bar drop links (2x)",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "rear_hub_L",
+  "group": "suspension",
+  "explode": [
+   -0.04,
+   0.28,
+   -0.06
+  ],
+  "desc": "Rear LH wheel carrier / knuckle with 5-link pick-up points",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "rear_suspension_links_L",
+  "group": "suspension",
+  "explode": [
+   -0.04,
+   0.28,
+   -0.06
+  ],
+  "desc": "Rear LH five-link suspension: upper camber, upper toe, lower spring, trailing, lower camber links",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "rear_spring_seat_L",
+  "group": "suspension",
+  "explode": [
+   -0.04,
+   0.28,
+   -0.06
+  ],
+  "desc": "Rear LH air-spring lower seat pad",
+  "mat": "rubber"
+ },
+ {
+  "name": "rear_strut_L_air_spring",
+  "group": "suspension",
+  "explode": [
+   -0.04,
+   0.28,
+   -0.06
+  ],
+  "desc": "rear_strut_L: air-spring bellows (5 convolutions, adaptive triple-chamber air suspension)",
+  "mat": "airspring"
+ },
+ {
+  "name": "rear_strut_L_damper",
+  "group": "suspension",
+  "explode": [
+   -0.04,
+   0.28,
+   -0.06
+  ],
+  "desc": "rear_strut_L: adaptive CDC damper body, piston rod, top mount, lower fork",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "rear_strut_L_top_mount_nuts",
+  "group": "suspension",
+  "explode": [
+   -0.04,
+   0.28,
+   -0.06
+  ],
+  "desc": "rear_strut_L: top-mount plate with 3x strut nuts",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "rear_hub_R",
+  "group": "suspension",
+  "explode": [
+   -0.04,
+   -0.28,
+   -0.06
+  ],
+  "desc": "Rear RH wheel carrier / knuckle with 5-link pick-up points",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "rear_suspension_links_R",
+  "group": "suspension",
+  "explode": [
+   -0.04,
+   -0.28,
+   -0.06
+  ],
+  "desc": "Rear RH five-link suspension: upper camber, upper toe, lower spring, trailing, lower camber links",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "rear_spring_seat_R",
+  "group": "suspension",
+  "explode": [
+   -0.04,
+   -0.28,
+   -0.06
+  ],
+  "desc": "Rear RH air-spring lower seat pad",
+  "mat": "rubber"
+ },
+ {
+  "name": "rear_strut_R_air_spring",
+  "group": "suspension",
+  "explode": [
+   -0.04,
+   -0.28,
+   -0.06
+  ],
+  "desc": "rear_strut_R: air-spring bellows (5 convolutions, adaptive triple-chamber air suspension)",
+  "mat": "airspring"
+ },
+ {
+  "name": "rear_strut_R_damper",
+  "group": "suspension",
+  "explode": [
+   -0.04,
+   -0.28,
+   -0.06
+  ],
+  "desc": "rear_strut_R: adaptive CDC damper body, piston rod, top mount, lower fork",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "rear_strut_R_top_mount_nuts",
+  "group": "suspension",
+  "explode": [
+   -0.04,
+   -0.28,
+   -0.06
+  ],
+  "desc": "rear_strut_R: top-mount plate with 3x strut nuts",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "rear_anti_roll_bar",
+  "group": "suspension",
+  "explode": [
+   -0.2,
+   0.0,
+   -0.34
+  ],
+  "desc": "Rear anti-roll bar with bushings",
+  "mat": "spring_steel"
+ },
+ {
+  "name": "rear_arb_links",
+  "group": "suspension",
+  "explode": [
+   -0.2,
+   0.0,
+   -0.34
+  ],
+  "desc": "Rear anti-roll bar drop links (2x)",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "steering_rack",
+  "group": "steering",
+  "explode": [
+   0.22,
+   0.0,
+   -0.3
+  ],
+  "desc": "Variable-ratio electric power steering (EPS) rack-and-pinion housing, 2.33 turns lock-to-lock",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "steering_eps_motor",
+  "group": "steering",
+  "explode": [
+   0.22,
+   0.0,
+   -0.3
+  ],
+  "desc": "EPS assist motor and ECU mounted on steering rack",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "steering_tie_rods",
+  "group": "steering",
+  "explode": [
+   0.22,
+   0.0,
+   -0.3
+  ],
+  "desc": "Tie rods with outer ball joints (LH + RH)",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "steering_intermediate_shaft",
+  "group": "steering",
+  "explode": [
+   0.22,
+   0.0,
+   -0.3
+  ],
+  "desc": "Intermediate steering shaft with universal joints (column to rack)",
+  "mat": "steel"
+ },
+ {
+  "name": "aero_front_shield",
+  "group": "aero",
+  "explode": [
+   0.18,
+   0.0,
+   -0.26
+  ],
+  "desc": "Front underbody aero shield / splash tray, fibreglass composite, with ribs",
+  "mat": "plastic"
+ },
+ {
+  "name": "aero_rear_shield",
+  "group": "aero",
+  "explode": [
+   -0.25,
+   0.0,
+   -0.26
+  ],
+  "desc": "Rear underbody aero shield / diffuser tray, fibreglass composite",
+  "mat": "plastic"
+ },
+ {
+  "name": "rear_diffuser_strakes",
+  "group": "aero",
+  "explode": [
+   -0.4,
+   0.0,
+   -0.28
+  ],
+  "desc": "Rear underbody diffuser strakes (5x), carbon-reinforced polymer",
+  "mat": "carbon"
+ },
+ {
+  "name": "battery_skid_plate",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery underbody skid plate, 1.5 mm high-strength steel, stone-impact protection",
+  "mat": "brushed_steel"
+ },
+ {
+  "name": "battery_tray",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "HV battery enclosure tray, extruded aluminium with integrated cooling plate, cast module separators and centre spine",
+  "mat": "enclosure"
+ },
+ {
+  "name": "battery_mounting_flange",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery enclosure perimeter mounting flange, 18 mm",
+  "mat": "enclosure"
+ },
+ {
+  "name": "battery_mount_bolts",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery pack-to-body mounting bolts (20x M12 flange hex, 110 Nm)",
+  "mat": "zinc"
+ },
+ {
+  "name": "battery_coolant_ports",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery coolant inlet/outlet quick-connect ports (2x) with O-ring seals",
+  "mat": "coolant_pipe"
+ },
+ {
+  "name": "battery_warning_label",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "HV battery warning / UN38.3 label on enclosure side",
+  "mat": "label_amber"
+ },
+ {
+  "name": "battery_cover_seal",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -1.42
+  ],
+  "desc": "Battery cover perimeter compression seal (IP67/IP68)",
+  "mat": "rubber"
+ },
+ {
+  "name": "battery_cover",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -1.42
+  ],
+  "desc": "HV battery top cover / structural lid, 18 mm aluminium with stamped ribs and acoustic backing",
+  "mat": "enclosure"
+ },
+ {
+  "name": "battery_cover_ribs",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -1.42
+  ],
+  "desc": "Cover stiffening ribs (stamped aluminium, 8 transverse + 3 longitudinal)",
+  "mat": "enclosure"
+ },
+ {
+  "name": "battery_cover_labels",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -1.42
+  ],
+  "desc": "HV warning diamond labels on battery cover (2x)",
+  "mat": "label_amber"
+ },
+ {
+  "name": "battery_cover_bolts",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -1.42
+  ],
+  "desc": "Battery cover / flange bolts (20x M12 hex flange, 30 Nm)",
+  "mat": "zinc"
+ },
+ {
+  "name": "batt_module_1_cells",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 1: 22 x 72 = 1,584 cylindrical 18650 NCA cells (Panasonic), 72p brick rows",
+  "mat": "cell_wrap"
+ },
+ {
+  "name": "batt_module_1_frame",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 1: glass-filled polymer module frame / carrier with cell dividers and lifting lugs",
+  "mat": "plastic"
+ },
+ {
+  "name": "batt_module_1_busbars",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 1: 22 laser-welded busbar strips (72 cell tabs per row) with end terminals",
+  "mat": "copper"
+ },
+ {
+  "name": "batt_module_1_sense_harness",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 1: voltage/temperature sense harness and voltage taps",
+  "mat": "pcb_black"
+ },
+ {
+  "name": "batt_module_1_cooling",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 1: serpentine liquid-cooling ribbon (4 passes, 3 U-bends) with inlet/outlet stubs",
+  "mat": "coolant_blue"
+ },
+ {
+  "name": "batt_module_1_terminals",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 1: high-voltage terminal blocks (orange) and module end plates",
+  "mat": "hv_connector"
+ },
+ {
+  "name": "batt_module_2_cells",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 2: 22 x 72 = 1,584 cylindrical 18650 NCA cells (Panasonic), 72p brick rows",
+  "mat": "cell_wrap"
+ },
+ {
+  "name": "batt_module_2_frame",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 2: glass-filled polymer module frame / carrier with cell dividers and lifting lugs",
+  "mat": "plastic"
+ },
+ {
+  "name": "batt_module_2_busbars",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 2: 22 laser-welded busbar strips (72 cell tabs per row) with end terminals",
+  "mat": "copper"
+ },
+ {
+  "name": "batt_module_2_sense_harness",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 2: voltage/temperature sense harness and voltage taps",
+  "mat": "pcb_black"
+ },
+ {
+  "name": "batt_module_2_cooling",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 2: serpentine liquid-cooling ribbon (4 passes, 3 U-bends) with inlet/outlet stubs",
+  "mat": "coolant_blue"
+ },
+ {
+  "name": "batt_module_2_terminals",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 2: high-voltage terminal blocks (orange) and module end plates",
+  "mat": "hv_connector"
+ },
+ {
+  "name": "batt_module_3_cells",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 3: 22 x 72 = 1,584 cylindrical 18650 NCA cells (Panasonic), 72p brick rows",
+  "mat": "cell_wrap"
+ },
+ {
+  "name": "batt_module_3_frame",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 3: glass-filled polymer module frame / carrier with cell dividers and lifting lugs",
+  "mat": "plastic"
+ },
+ {
+  "name": "batt_module_3_busbars",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 3: 22 laser-welded busbar strips (72 cell tabs per row) with end terminals",
+  "mat": "copper"
+ },
+ {
+  "name": "batt_module_3_sense_harness",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 3: voltage/temperature sense harness and voltage taps",
+  "mat": "pcb_black"
+ },
+ {
+  "name": "batt_module_3_cooling",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 3: serpentine liquid-cooling ribbon (4 passes, 3 U-bends) with inlet/outlet stubs",
+  "mat": "coolant_blue"
+ },
+ {
+  "name": "batt_module_3_terminals",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 3: high-voltage terminal blocks (orange) and module end plates",
+  "mat": "hv_connector"
+ },
+ {
+  "name": "batt_module_4_cells",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 4: 22 x 72 = 1,584 cylindrical 18650 NCA cells (Panasonic), 72p brick rows",
+  "mat": "cell_wrap"
+ },
+ {
+  "name": "batt_module_4_frame",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 4: glass-filled polymer module frame / carrier with cell dividers and lifting lugs",
+  "mat": "plastic"
+ },
+ {
+  "name": "batt_module_4_busbars",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 4: 22 laser-welded busbar strips (72 cell tabs per row) with end terminals",
+  "mat": "copper"
+ },
+ {
+  "name": "batt_module_4_sense_harness",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 4: voltage/temperature sense harness and voltage taps",
+  "mat": "pcb_black"
+ },
+ {
+  "name": "batt_module_4_cooling",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 4: serpentine liquid-cooling ribbon (4 passes, 3 U-bends) with inlet/outlet stubs",
+  "mat": "coolant_blue"
+ },
+ {
+  "name": "batt_module_4_terminals",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 4: high-voltage terminal blocks (orange) and module end plates",
+  "mat": "hv_connector"
+ },
+ {
+  "name": "batt_module_5_cells",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 5: 22 x 72 = 1,584 cylindrical 18650 NCA cells (Panasonic), 72p brick rows",
+  "mat": "cell_wrap"
+ },
+ {
+  "name": "batt_module_5_frame",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 5: glass-filled polymer module frame / carrier with cell dividers and lifting lugs",
+  "mat": "plastic"
+ },
+ {
+  "name": "batt_module_5_busbars",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 5: 22 laser-welded busbar strips (72 cell tabs per row) with end terminals",
+  "mat": "copper"
+ },
+ {
+  "name": "batt_module_5_sense_harness",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 5: voltage/temperature sense harness and voltage taps",
+  "mat": "pcb_black"
+ },
+ {
+  "name": "batt_module_5_cooling",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 5: serpentine liquid-cooling ribbon (4 passes, 3 U-bends) with inlet/outlet stubs",
+  "mat": "coolant_blue"
+ },
+ {
+  "name": "batt_module_5_terminals",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery module 5: high-voltage terminal blocks (orange) and module end plates",
+  "mat": "hv_connector"
+ },
+ {
+  "name": "battery_bms_pcb",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Battery management system (BMS) controller PCBA, 0.56 m wide",
+  "mat": "pcb_green"
+ },
+ {
+  "name": "battery_bms_chips",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "BMS microcontroller, AFE monitor ICs and isolation transformers",
+  "mat": "pcb_black"
+ },
+ {
+  "name": "battery_bms_connectors",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "BMS harness connectors (low-voltage signal, 2x)",
+  "mat": "dark_chrome"
+ },
+ {
+  "name": "battery_contactors",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "2x high-voltage main contactors (500 A, ceramic arc chamber)",
+  "mat": "inverter"
+ },
+ {
+  "name": "battery_pyrofuse",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Pyrotechnic high-voltage fuse / battery disconnect unit housing (orange)",
+  "mat": "hv_connector"
+ },
+ {
+  "name": "battery_hv_busbars",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "High-voltage internal busbars connecting contactors, pyro-fuse and modules",
+  "mat": "copper"
+ },
+ {
+  "name": "battery_hv_cables",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "High-voltage output cables (orange, 400 A) to front/rear drive units",
+  "mat": "hv_orange"
+ },
+ {
+  "name": "battery_intermodule_busbars",
+  "group": "battery",
+  "explode": [
+   0.28,
+   1.32,
+   -0.82
+  ],
+  "desc": "Inter-module busbar jumpers (aluminium, 8x) linking the five modules in series (110s)",
+  "mat": "brushed_steel"
+ },
+ {
+  "name": "seat_front_L_cushion",
+  "group": "seats",
+  "explode": [
+   0.1,
+   0.2,
+   0.48
+  ],
+  "desc": "Seat front_L: cushion with white leather cover and foam",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_front_L_thigh_bolster",
+  "group": "seats",
+  "explode": [
+   0.1,
+   0.2,
+   0.48
+  ],
+  "desc": "Seat front_L: extendable thigh bolster",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_front_L_side_bolsters",
+  "group": "seats",
+  "explode": [
+   0.1,
+   0.2,
+   0.48
+  ],
+  "desc": "Seat front_L: left/right cushion side bolsters",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_front_L_cushion_insert",
+  "group": "seats",
+  "explode": [
+   0.1,
+   0.2,
+   0.48
+  ],
+  "desc": "Seat front_L: perforated Alcantara cushion centre insert",
+  "mat": "alcantara"
+ },
+ {
+  "name": "seat_front_L_backrest",
+  "group": "seats",
+  "explode": [
+   0.1,
+   0.2,
+   0.48
+  ],
+  "desc": "Seat front_L: backrest with white leather bolsters and integrated side airbag",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_front_L_back_insert",
+  "group": "seats",
+  "explode": [
+   0.1,
+   0.2,
+   0.48
+  ],
+  "desc": "Seat front_L: perforated Alcantara backrest centre insert",
+  "mat": "alcantara"
+ },
+ {
+  "name": "seat_front_L_back_shell",
+  "group": "seats",
+  "explode": [
+   0.1,
+   0.2,
+   0.48
+  ],
+  "desc": "Seat front_L: hard back shell with map pocket",
+  "mat": "leather_black"
+ },
+ {
+  "name": "seat_front_L_seam",
+  "group": "seats",
+  "explode": [
+   0.1,
+   0.2,
+   0.48
+  ],
+  "desc": "Seat front_L: contrast stitching / trim seam",
+  "mat": "stitch"
+ },
+ {
+  "name": "seat_front_L_headrest",
+  "group": "seats",
+  "explode": [
+   0.1,
+   0.2,
+   0.48
+  ],
+  "desc": "Seat front_L: adjustable headrest, white leather",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_front_L_headrest_posts",
+  "group": "seats",
+  "explode": [
+   0.1,
+   0.2,
+   0.48
+  ],
+  "desc": "Seat front_L: headrest guide posts (2x, chrome)",
+  "mat": "chrome"
+ },
+ {
+  "name": "seat_front_L_pedestal",
+  "group": "seats",
+  "explode": [
+   0.1,
+   0.2,
+   0.48
+  ],
+  "desc": "Seat front_L: seat base pedestal / riser",
+  "mat": "plastic"
+ },
+ {
+  "name": "seat_front_L_rails",
+  "group": "seats",
+  "explode": [
+   0.1,
+   0.2,
+   0.48
+  ],
+  "desc": "Seat front_L: longitudinal slide rails and cross brackets",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "seat_front_L_motor",
+  "group": "seats",
+  "explode": [
+   0.1,
+   0.2,
+   0.48
+  ],
+  "desc": "Seat front_L: 12 V seat-adjustment motor, gearbox and drive screw",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "seat_front_L_mounting_bolts",
+  "group": "seats",
+  "explode": [
+   0.1,
+   0.2,
+   0.48
+  ],
+  "desc": "Seat front_L: 4x seat rail mounting bolts (M10, 45 Nm)",
+  "mat": "zinc"
+ },
+ {
+  "name": "seat_front_L_buckle",
+  "group": "seats",
+  "explode": [
+   0.1,
+   0.2,
+   0.48
+  ],
+  "desc": "Seat front_L: seat-belt buckle stalk and housing",
+  "mat": "plastic"
+ },
+ {
+  "name": "seat_front_L_buckle_button",
+  "group": "seats",
+  "explode": [
+   0.1,
+   0.2,
+   0.48
+  ],
+  "desc": "Seat front_L: red seat-belt release button",
+  "mat": "badge_red"
+ },
+ {
+  "name": "seat_front_R_cushion",
+  "group": "seats",
+  "explode": [
+   0.1,
+   -0.2,
+   0.48
+  ],
+  "desc": "Seat front_R: cushion with white leather cover and foam",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_front_R_thigh_bolster",
+  "group": "seats",
+  "explode": [
+   0.1,
+   -0.2,
+   0.48
+  ],
+  "desc": "Seat front_R: extendable thigh bolster",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_front_R_side_bolsters",
+  "group": "seats",
+  "explode": [
+   0.1,
+   -0.2,
+   0.48
+  ],
+  "desc": "Seat front_R: left/right cushion side bolsters",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_front_R_cushion_insert",
+  "group": "seats",
+  "explode": [
+   0.1,
+   -0.2,
+   0.48
+  ],
+  "desc": "Seat front_R: perforated Alcantara cushion centre insert",
+  "mat": "alcantara"
+ },
+ {
+  "name": "seat_front_R_backrest",
+  "group": "seats",
+  "explode": [
+   0.1,
+   -0.2,
+   0.48
+  ],
+  "desc": "Seat front_R: backrest with white leather bolsters and integrated side airbag",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_front_R_back_insert",
+  "group": "seats",
+  "explode": [
+   0.1,
+   -0.2,
+   0.48
+  ],
+  "desc": "Seat front_R: perforated Alcantara backrest centre insert",
+  "mat": "alcantara"
+ },
+ {
+  "name": "seat_front_R_back_shell",
+  "group": "seats",
+  "explode": [
+   0.1,
+   -0.2,
+   0.48
+  ],
+  "desc": "Seat front_R: hard back shell with map pocket",
+  "mat": "leather_black"
+ },
+ {
+  "name": "seat_front_R_seam",
+  "group": "seats",
+  "explode": [
+   0.1,
+   -0.2,
+   0.48
+  ],
+  "desc": "Seat front_R: contrast stitching / trim seam",
+  "mat": "stitch"
+ },
+ {
+  "name": "seat_front_R_headrest",
+  "group": "seats",
+  "explode": [
+   0.1,
+   -0.2,
+   0.48
+  ],
+  "desc": "Seat front_R: adjustable headrest, white leather",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_front_R_headrest_posts",
+  "group": "seats",
+  "explode": [
+   0.1,
+   -0.2,
+   0.48
+  ],
+  "desc": "Seat front_R: headrest guide posts (2x, chrome)",
+  "mat": "chrome"
+ },
+ {
+  "name": "seat_front_R_pedestal",
+  "group": "seats",
+  "explode": [
+   0.1,
+   -0.2,
+   0.48
+  ],
+  "desc": "Seat front_R: seat base pedestal / riser",
+  "mat": "plastic"
+ },
+ {
+  "name": "seat_front_R_rails",
+  "group": "seats",
+  "explode": [
+   0.1,
+   -0.2,
+   0.48
+  ],
+  "desc": "Seat front_R: longitudinal slide rails and cross brackets",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "seat_front_R_motor",
+  "group": "seats",
+  "explode": [
+   0.1,
+   -0.2,
+   0.48
+  ],
+  "desc": "Seat front_R: 12 V seat-adjustment motor, gearbox and drive screw",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "seat_front_R_mounting_bolts",
+  "group": "seats",
+  "explode": [
+   0.1,
+   -0.2,
+   0.48
+  ],
+  "desc": "Seat front_R: 4x seat rail mounting bolts (M10, 45 Nm)",
+  "mat": "zinc"
+ },
+ {
+  "name": "seat_front_R_buckle",
+  "group": "seats",
+  "explode": [
+   0.1,
+   -0.2,
+   0.48
+  ],
+  "desc": "Seat front_R: seat-belt buckle stalk and housing",
+  "mat": "plastic"
+ },
+ {
+  "name": "seat_front_R_buckle_button",
+  "group": "seats",
+  "explode": [
+   0.1,
+   -0.2,
+   0.48
+  ],
+  "desc": "Seat front_R: red seat-belt release button",
+  "mat": "badge_red"
+ },
+ {
+  "name": "seat_second_L_cushion",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   0.2,
+   0.52
+  ],
+  "desc": "Seat second_L: cushion with white leather cover and foam",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_second_L_thigh_bolster",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   0.2,
+   0.52
+  ],
+  "desc": "Seat second_L: extendable thigh bolster",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_second_L_side_bolsters",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   0.2,
+   0.52
+  ],
+  "desc": "Seat second_L: left/right cushion side bolsters",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_second_L_cushion_insert",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   0.2,
+   0.52
+  ],
+  "desc": "Seat second_L: perforated Alcantara cushion centre insert",
+  "mat": "alcantara"
+ },
+ {
+  "name": "seat_second_L_backrest",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   0.2,
+   0.52
+  ],
+  "desc": "Seat second_L: backrest with white leather bolsters and integrated side airbag",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_second_L_back_insert",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   0.2,
+   0.52
+  ],
+  "desc": "Seat second_L: perforated Alcantara backrest centre insert",
+  "mat": "alcantara"
+ },
+ {
+  "name": "seat_second_L_back_shell",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   0.2,
+   0.52
+  ],
+  "desc": "Seat second_L: hard back shell with map pocket",
+  "mat": "leather_black"
+ },
+ {
+  "name": "seat_second_L_seam",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   0.2,
+   0.52
+  ],
+  "desc": "Seat second_L: contrast stitching / trim seam",
+  "mat": "stitch"
+ },
+ {
+  "name": "seat_second_L_headrest",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   0.2,
+   0.52
+  ],
+  "desc": "Seat second_L: adjustable headrest, white leather",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_second_L_headrest_posts",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   0.2,
+   0.52
+  ],
+  "desc": "Seat second_L: headrest guide posts (2x, chrome)",
+  "mat": "chrome"
+ },
+ {
+  "name": "seat_second_L_pedestal",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   0.2,
+   0.52
+  ],
+  "desc": "Seat second_L: seat base pedestal / riser",
+  "mat": "plastic"
+ },
+ {
+  "name": "seat_second_L_rails",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   0.2,
+   0.52
+  ],
+  "desc": "Seat second_L: longitudinal slide rails and cross brackets",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "seat_second_L_motor",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   0.2,
+   0.52
+  ],
+  "desc": "Seat second_L: 12 V seat-adjustment motor, gearbox and drive screw",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "seat_second_L_mounting_bolts",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   0.2,
+   0.52
+  ],
+  "desc": "Seat second_L: 4x seat rail mounting bolts (M10, 45 Nm)",
+  "mat": "zinc"
+ },
+ {
+  "name": "seat_second_L_buckle",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   0.2,
+   0.52
+  ],
+  "desc": "Seat second_L: seat-belt buckle stalk and housing",
+  "mat": "plastic"
+ },
+ {
+  "name": "seat_second_L_buckle_button",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   0.2,
+   0.52
+  ],
+  "desc": "Seat second_L: red seat-belt release button",
+  "mat": "badge_red"
+ },
+ {
+  "name": "seat_second_L_armrest",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   0.2,
+   0.52
+  ],
+  "desc": "Seat second_L: inner armrest with support",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_second_R_cushion",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   -0.2,
+   0.52
+  ],
+  "desc": "Seat second_R: cushion with white leather cover and foam",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_second_R_thigh_bolster",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   -0.2,
+   0.52
+  ],
+  "desc": "Seat second_R: extendable thigh bolster",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_second_R_side_bolsters",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   -0.2,
+   0.52
+  ],
+  "desc": "Seat second_R: left/right cushion side bolsters",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_second_R_cushion_insert",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   -0.2,
+   0.52
+  ],
+  "desc": "Seat second_R: perforated Alcantara cushion centre insert",
+  "mat": "alcantara"
+ },
+ {
+  "name": "seat_second_R_backrest",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   -0.2,
+   0.52
+  ],
+  "desc": "Seat second_R: backrest with white leather bolsters and integrated side airbag",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_second_R_back_insert",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   -0.2,
+   0.52
+  ],
+  "desc": "Seat second_R: perforated Alcantara backrest centre insert",
+  "mat": "alcantara"
+ },
+ {
+  "name": "seat_second_R_back_shell",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   -0.2,
+   0.52
+  ],
+  "desc": "Seat second_R: hard back shell with map pocket",
+  "mat": "leather_black"
+ },
+ {
+  "name": "seat_second_R_seam",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   -0.2,
+   0.52
+  ],
+  "desc": "Seat second_R: contrast stitching / trim seam",
+  "mat": "stitch"
+ },
+ {
+  "name": "seat_second_R_headrest",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   -0.2,
+   0.52
+  ],
+  "desc": "Seat second_R: adjustable headrest, white leather",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_second_R_headrest_posts",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   -0.2,
+   0.52
+  ],
+  "desc": "Seat second_R: headrest guide posts (2x, chrome)",
+  "mat": "chrome"
+ },
+ {
+  "name": "seat_second_R_pedestal",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   -0.2,
+   0.52
+  ],
+  "desc": "Seat second_R: seat base pedestal / riser",
+  "mat": "plastic"
+ },
+ {
+  "name": "seat_second_R_rails",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   -0.2,
+   0.52
+  ],
+  "desc": "Seat second_R: longitudinal slide rails and cross brackets",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "seat_second_R_motor",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   -0.2,
+   0.52
+  ],
+  "desc": "Seat second_R: 12 V seat-adjustment motor, gearbox and drive screw",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "seat_second_R_mounting_bolts",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   -0.2,
+   0.52
+  ],
+  "desc": "Seat second_R: 4x seat rail mounting bolts (M10, 45 Nm)",
+  "mat": "zinc"
+ },
+ {
+  "name": "seat_second_R_buckle",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   -0.2,
+   0.52
+  ],
+  "desc": "Seat second_R: seat-belt buckle stalk and housing",
+  "mat": "plastic"
+ },
+ {
+  "name": "seat_second_R_buckle_button",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   -0.2,
+   0.52
+  ],
+  "desc": "Seat second_R: red seat-belt release button",
+  "mat": "badge_red"
+ },
+ {
+  "name": "seat_second_R_armrest",
+  "group": "seats",
+  "explode": [
+   -0.08,
+   -0.2,
+   0.52
+  ],
+  "desc": "Seat second_R: inner armrest with support",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_third_L_cushion",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   0.22,
+   0.64
+  ],
+  "desc": "Seat third_L: cushion with white leather cover and foam",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_third_L_thigh_bolster",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   0.22,
+   0.64
+  ],
+  "desc": "Seat third_L: extendable thigh bolster",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_third_L_side_bolsters",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   0.22,
+   0.64
+  ],
+  "desc": "Seat third_L: left/right cushion side bolsters",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_third_L_cushion_insert",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   0.22,
+   0.64
+  ],
+  "desc": "Seat third_L: perforated Alcantara cushion centre insert",
+  "mat": "alcantara"
+ },
+ {
+  "name": "seat_third_L_backrest",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   0.22,
+   0.64
+  ],
+  "desc": "Seat third_L: backrest with white leather bolsters and integrated side airbag",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_third_L_back_insert",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   0.22,
+   0.64
+  ],
+  "desc": "Seat third_L: perforated Alcantara backrest centre insert",
+  "mat": "alcantara"
+ },
+ {
+  "name": "seat_third_L_back_shell",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   0.22,
+   0.64
+  ],
+  "desc": "Seat third_L: hard back shell with map pocket",
+  "mat": "leather_black"
+ },
+ {
+  "name": "seat_third_L_seam",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   0.22,
+   0.64
+  ],
+  "desc": "Seat third_L: contrast stitching / trim seam",
+  "mat": "stitch"
+ },
+ {
+  "name": "seat_third_L_headrest",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   0.22,
+   0.64
+  ],
+  "desc": "Seat third_L: adjustable headrest, white leather",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_third_L_headrest_posts",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   0.22,
+   0.64
+  ],
+  "desc": "Seat third_L: headrest guide posts (2x, chrome)",
+  "mat": "chrome"
+ },
+ {
+  "name": "seat_third_L_pedestal",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   0.22,
+   0.64
+  ],
+  "desc": "Seat third_L: seat base pedestal / riser",
+  "mat": "plastic"
+ },
+ {
+  "name": "seat_third_L_rails",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   0.22,
+   0.64
+  ],
+  "desc": "Seat third_L: longitudinal slide rails and cross brackets",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "seat_third_L_motor",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   0.22,
+   0.64
+  ],
+  "desc": "Seat third_L: 12 V seat-adjustment motor, gearbox and drive screw",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "seat_third_L_mounting_bolts",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   0.22,
+   0.64
+  ],
+  "desc": "Seat third_L: 4x seat rail mounting bolts (M10, 45 Nm)",
+  "mat": "zinc"
+ },
+ {
+  "name": "seat_third_L_buckle",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   0.22,
+   0.64
+  ],
+  "desc": "Seat third_L: seat-belt buckle stalk and housing",
+  "mat": "plastic"
+ },
+ {
+  "name": "seat_third_L_buckle_button",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   0.22,
+   0.64
+  ],
+  "desc": "Seat third_L: red seat-belt release button",
+  "mat": "badge_red"
+ },
+ {
+  "name": "seat_third_L_armrest",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   0.22,
+   0.64
+  ],
+  "desc": "Seat third_L: inner armrest with support",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_third_R_cushion",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   -0.22,
+   0.64
+  ],
+  "desc": "Seat third_R: cushion with white leather cover and foam",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_third_R_thigh_bolster",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   -0.22,
+   0.64
+  ],
+  "desc": "Seat third_R: extendable thigh bolster",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_third_R_side_bolsters",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   -0.22,
+   0.64
+  ],
+  "desc": "Seat third_R: left/right cushion side bolsters",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_third_R_cushion_insert",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   -0.22,
+   0.64
+  ],
+  "desc": "Seat third_R: perforated Alcantara cushion centre insert",
+  "mat": "alcantara"
+ },
+ {
+  "name": "seat_third_R_backrest",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   -0.22,
+   0.64
+  ],
+  "desc": "Seat third_R: backrest with white leather bolsters and integrated side airbag",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_third_R_back_insert",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   -0.22,
+   0.64
+  ],
+  "desc": "Seat third_R: perforated Alcantara backrest centre insert",
+  "mat": "alcantara"
+ },
+ {
+  "name": "seat_third_R_back_shell",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   -0.22,
+   0.64
+  ],
+  "desc": "Seat third_R: hard back shell with map pocket",
+  "mat": "leather_black"
+ },
+ {
+  "name": "seat_third_R_seam",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   -0.22,
+   0.64
+  ],
+  "desc": "Seat third_R: contrast stitching / trim seam",
+  "mat": "stitch"
+ },
+ {
+  "name": "seat_third_R_headrest",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   -0.22,
+   0.64
+  ],
+  "desc": "Seat third_R: adjustable headrest, white leather",
+  "mat": "leather_white"
+ },
+ {
+  "name": "seat_third_R_headrest_posts",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   -0.22,
+   0.64
+  ],
+  "desc": "Seat third_R: headrest guide posts (2x, chrome)",
+  "mat": "chrome"
+ },
+ {
+  "name": "seat_third_R_pedestal",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   -0.22,
+   0.64
+  ],
+  "desc": "Seat third_R: seat base pedestal / riser",
+  "mat": "plastic"
+ },
+ {
+  "name": "seat_third_R_rails",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   -0.22,
+   0.64
+  ],
+  "desc": "Seat third_R: longitudinal slide rails and cross brackets",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "seat_third_R_motor",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   -0.22,
+   0.64
+  ],
+  "desc": "Seat third_R: 12 V seat-adjustment motor, gearbox and drive screw",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "seat_third_R_mounting_bolts",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   -0.22,
+   0.64
+  ],
+  "desc": "Seat third_R: 4x seat rail mounting bolts (M10, 45 Nm)",
+  "mat": "zinc"
+ },
+ {
+  "name": "seat_third_R_buckle",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   -0.22,
+   0.64
+  ],
+  "desc": "Seat third_R: seat-belt buckle stalk and housing",
+  "mat": "plastic"
+ },
+ {
+  "name": "seat_third_R_buckle_button",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   -0.22,
+   0.64
+  ],
+  "desc": "Seat third_R: red seat-belt release button",
+  "mat": "badge_red"
+ },
+ {
+  "name": "seat_third_R_armrest",
+  "group": "seats",
+  "explode": [
+   -1.12,
+   -0.22,
+   0.64
+  ],
+  "desc": "Seat third_R: inner armrest with support",
+  "mat": "leather_white"
+ },
+ {
+  "name": "dashboard_main",
+  "group": "dashboard",
+  "explode": [
+   0.34,
+   0.0,
+   0.36
+  ],
+  "desc": "Full-width instrument panel / dashboard, soft-touch leather, wraparound ends",
+  "mat": "leather_black"
+ },
+ {
+  "name": "dashboard_wood_trim",
+  "group": "dashboard",
+  "explode": [
+   0.34,
+   0.0,
+   0.36
+  ],
+  "desc": "Open-pore walnut dashboard trim strip",
+  "mat": "walnut"
+ },
+ {
+  "name": "dashboard_chrome_line",
+  "group": "dashboard",
+  "explode": [
+   0.34,
+   0.0,
+   0.36
+  ],
+  "desc": "Chrome accent line below walnut trim",
+  "mat": "chrome"
+ },
+ {
+  "name": "dashboard_ambient_light",
+  "group": "dashboard",
+  "explode": [
+   0.34,
+   0.0,
+   0.36
+  ],
+  "desc": "Ambient LED light strip along dashboard trim",
+  "mat": "led_soft"
+ },
+ {
+  "name": "dashboard_vents",
+  "group": "dashboard",
+  "explode": [
+   0.34,
+   0.0,
+   0.36
+  ],
+  "desc": "Dashboard air vents, gloss-black bezels (4x)",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "dashboard_vent_slats",
+  "group": "dashboard",
+  "explode": [
+   0.34,
+   0.0,
+   0.36
+  ],
+  "desc": "Vent louvre slats, satin chrome (8x)",
+  "mat": "chrome"
+ },
+ {
+  "name": "dashboard_center_speaker",
+  "group": "dashboard",
+  "explode": [
+   0.34,
+   0.0,
+   0.36
+  ],
+  "desc": "Centre dash speaker grille (part of 22-speaker audio system)",
+  "mat": "trim_black"
+ },
+ {
+  "name": "glovebox_seam",
+  "group": "dashboard",
+  "explode": [
+   0.34,
+   0.0,
+   0.36
+  ],
+  "desc": "Glovebox shut line",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "cluster_binnacle",
+  "group": "dashboard",
+  "explode": [
+   0.34,
+   0.0,
+   0.36
+  ],
+  "desc": "Instrument-cluster binnacle / hood, driver side",
+  "mat": "leather_black"
+ },
+ {
+  "name": "cluster_bezel",
+  "group": "dashboard",
+  "explode": [
+   0.34,
+   0.0,
+   0.36
+  ],
+  "desc": "12.3-inch digital cluster bezel, gloss black",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "cluster_screen",
+  "group": "dashboard",
+  "explode": [
+   0.34,
+   0.0,
+   0.36
+  ],
+  "desc": "Digital instrument cluster display (12.3-inch equivalent)",
+  "mat": "screen"
+ },
+ {
+  "name": "cluster_ui_screen_ui_white",
+  "group": "dashboard",
+  "explode": [
+   0.34,
+   0.0,
+   0.36
+  ],
+  "desc": "Instrument cluster UI graphics element",
+  "mat": "screen_ui_white"
+ },
+ {
+  "name": "cluster_ui_screen_ui_cyan",
+  "group": "dashboard",
+  "explode": [
+   0.34,
+   0.0,
+   0.36
+  ],
+  "desc": "Instrument cluster UI graphics element",
+  "mat": "screen_ui_cyan"
+ },
+ {
+  "name": "cluster_ui_screen_ui_green",
+  "group": "dashboard",
+  "explode": [
+   0.34,
+   0.0,
+   0.36
+  ],
+  "desc": "Instrument cluster UI graphics element",
+  "mat": "screen_ui_green"
+ },
+ {
+  "name": "steering_column",
+  "group": "dashboard",
+  "explode": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "desc": "Steering column with shroud (no stalks, 2021+ layout)",
+  "mat": "trim_black"
+ },
+ {
+  "name": "pedal_accelerator",
+  "group": "dashboard",
+  "explode": [
+   0.34,
+   0.0,
+   0.36
+  ],
+  "desc": "Electronic accelerator pedal with kick-down switch",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "pedal_brake",
+  "group": "dashboard",
+  "explode": [
+   0.34,
+   0.0,
+   0.36
+  ],
+  "desc": "Brake pedal with rubber pad and arm",
+  "mat": "rubber"
+ },
+ {
+  "name": "dash_crossbeam",
+  "group": "dashboard",
+  "explode": [
+   0.136,
+   0.0,
+   0.144
+  ],
+  "desc": "Steel/aluminium cross-car instrument panel beam",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "center_screen_bezel",
+  "group": "screens",
+  "explode": [
+   0.4,
+   0.0,
+   0.42
+  ],
+  "desc": "17-inch centre touchscreen housing and bezel, gloss black, tilt mechanism",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "center_screen_glass",
+  "group": "screens",
+  "explode": [
+   0.4,
+   0.0,
+   0.42
+  ],
+  "desc": "17-inch centre touchscreen glass, 2200 x 1300, left-right tilt",
+  "mat": "screen"
+ },
+ {
+  "name": "screen_ui_screen_ui_grey",
+  "group": "screens",
+  "explode": [
+   0.4,
+   0.0,
+   0.42
+  ],
+  "desc": "17-inch touchscreen UI graphic element",
+  "mat": "screen_ui_grey"
+ },
+ {
+  "name": "screen_ui_screen_ui_cyan",
+  "group": "screens",
+  "explode": [
+   0.4,
+   0.0,
+   0.42
+  ],
+  "desc": "17-inch touchscreen UI graphic element",
+  "mat": "screen_ui_cyan"
+ },
+ {
+  "name": "screen_ui_screen_ui_blue",
+  "group": "screens",
+  "explode": [
+   0.4,
+   0.0,
+   0.42
+  ],
+  "desc": "17-inch touchscreen UI graphic element",
+  "mat": "screen_ui_blue"
+ },
+ {
+  "name": "screen_ui_screen_ui_white",
+  "group": "screens",
+  "explode": [
+   0.4,
+   0.0,
+   0.42
+  ],
+  "desc": "17-inch touchscreen UI graphic element",
+  "mat": "screen_ui_white"
+ },
+ {
+  "name": "screen_ui_screen_ui_green",
+  "group": "screens",
+  "explode": [
+   0.4,
+   0.0,
+   0.42
+  ],
+  "desc": "17-inch touchscreen UI graphic element",
+  "mat": "screen_ui_green"
+ },
+ {
+  "name": "screen_ui_screen_ui_red",
+  "group": "screens",
+  "explode": [
+   0.4,
+   0.0,
+   0.42
+  ],
+  "desc": "17-inch touchscreen UI graphic element",
+  "mat": "screen_ui_red"
+ },
+ {
+  "name": "yoke_rim",
+  "group": "yoke",
+  "explode": [
+   0.56,
+   0.06,
+   0.32
+  ],
+  "desc": "Yoke steering wheel: rectangular rim / top and bottom crossbars, leather",
+  "mat": "leather_black"
+ },
+ {
+  "name": "yoke_grips",
+  "group": "yoke",
+  "explode": [
+   0.56,
+   0.06,
+   0.32
+  ],
+  "desc": "Yoke steering wheel: two thick leather side grips with hand-stitched seams",
+  "mat": "leather_black"
+ },
+ {
+  "name": "yoke_hub",
+  "group": "yoke",
+  "explode": [
+   0.56,
+   0.06,
+   0.32
+  ],
+  "desc": "Yoke centre hub / horn pad, leather with metal-look bezel",
+  "mat": "leather_black"
+ },
+ {
+  "name": "yoke_spokes",
+  "group": "yoke",
+  "explode": [
+   0.56,
+   0.06,
+   0.32
+  ],
+  "desc": "Yoke spokes: left, right and lower cast-metal spokes",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "yoke_t_emblem",
+  "group": "yoke",
+  "explode": [
+   0.56,
+   0.06,
+   0.32
+  ],
+  "desc": "Tesla T emblem on yoke hub (chrome)",
+  "mat": "chrome"
+ },
+ {
+  "name": "yoke_controls",
+  "group": "yoke",
+  "explode": [
+   0.56,
+   0.06,
+   0.32
+  ],
+  "desc": "Yoke scroll wheels, haptic buttons (turn signals, lights, wipers, horn) – 2 clusters",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "console_front_body",
+  "group": "console",
+  "explode": [
+   0.16,
+   0.0,
+   0.36
+  ],
+  "desc": "Front centre console: main body, piano-black / leather, open storage",
+  "mat": "leather_black"
+ },
+ {
+  "name": "console_front_sliding_cover",
+  "group": "console",
+  "explode": [
+   0.16,
+   0.0,
+   0.36
+  ],
+  "desc": "Front console sliding cup-holder / storage cover in walnut",
+  "mat": "walnut"
+ },
+ {
+  "name": "console_front_armrest",
+  "group": "console",
+  "explode": [
+   0.16,
+   0.0,
+   0.36
+  ],
+  "desc": "Front console armrest, white leather with double stitching",
+  "mat": "leather_white"
+ },
+ {
+  "name": "console_wireless_pads",
+  "group": "console",
+  "explode": [
+   0.16,
+   0.0,
+   0.36
+  ],
+  "desc": "Dual wireless phone charging pads (Qi), 15 W each",
+  "mat": "alcantara"
+ },
+ {
+  "name": "console_usb_c",
+  "group": "console",
+  "explode": [
+   0.16,
+   0.0,
+   0.36
+  ],
+  "desc": "USB-C fast-charge ports, rear face of front console",
+  "mat": "dark_chrome"
+ },
+ {
+  "name": "console_cupholders",
+  "group": "console",
+  "explode": [
+   0.16,
+   0.0,
+   0.36
+  ],
+  "desc": "Retractable twin cupholders in front console",
+  "mat": "dark_chrome"
+ },
+ {
+  "name": "console_rear_vents",
+  "group": "console",
+  "explode": [
+   0.16,
+   0.0,
+   0.36
+  ],
+  "desc": "Rear climate vents on front console (2x)",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "console_rear_body",
+  "group": "console",
+  "explode": [
+   0.16,
+   0.0,
+   0.36
+  ],
+  "desc": "Second-row centre console between captain chairs",
+  "mat": "leather_black"
+ },
+ {
+  "name": "console_rear_armrest",
+  "group": "console",
+  "explode": [
+   0.16,
+   0.0,
+   0.36
+  ],
+  "desc": "Second-row console armrest, white leather",
+  "mat": "leather_white"
+ },
+ {
+  "name": "console_rear_cupholders",
+  "group": "console",
+  "explode": [
+   0.16,
+   0.0,
+   0.36
+  ],
+  "desc": "Second-row cupholders with sliding cover",
+  "mat": "dark_chrome"
+ },
+ {
+  "name": "rear_screen_bezel",
+  "group": "rear_screen",
+  "explode": [
+   -0.38,
+   0.0,
+   0.46
+  ],
+  "desc": "8-inch rear touchscreen housing / bezel",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "rear_screen_glass",
+  "group": "rear_screen",
+  "explode": [
+   -0.38,
+   0.0,
+   0.46
+  ],
+  "desc": "8-inch rear touchscreen glass (climate & entertainment)",
+  "mat": "screen"
+ },
+ {
+  "name": "rear_screen_ui_screen_ui_red",
+  "group": "rear_screen",
+  "explode": [
+   -0.38,
+   0.0,
+   0.46
+  ],
+  "desc": "Rear screen entertainment tile UI element",
+  "mat": "screen_ui_red"
+ },
+ {
+  "name": "rear_screen_ui_screen_ui_green",
+  "group": "rear_screen",
+  "explode": [
+   -0.38,
+   0.0,
+   0.46
+  ],
+  "desc": "Rear screen entertainment tile UI element",
+  "mat": "screen_ui_green"
+ },
+ {
+  "name": "rear_screen_ui_screen_ui_cyan",
+  "group": "rear_screen",
+  "explode": [
+   -0.38,
+   0.0,
+   0.46
+  ],
+  "desc": "Rear screen entertainment tile UI element",
+  "mat": "screen_ui_cyan"
+ },
+ {
+  "name": "cabin_carpet",
+  "group": "cabin_trim",
+  "explode": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "desc": "Cabin floor carpet over battery pack, moulded acoustic felt",
+  "mat": "carpet"
+ },
+ {
+  "name": "cabin_floor_mats",
+  "group": "cabin_trim",
+  "explode": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "desc": "Cabin floor mats, front / second / third row + rear load mat",
+  "mat": "carpet"
+ },
+ {
+  "name": "cargo_load_floor",
+  "group": "cabin_trim",
+  "explode": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "desc": "Rear cargo load floor over rear drive units",
+  "mat": "carpet"
+ },
+ {
+  "name": "front_firewall_insulation",
+  "group": "cabin_trim",
+  "explode": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "desc": "Front bulkhead / firewall acoustic insulation",
+  "mat": "acoustic"
+ },
+ {
+  "name": "sill_inner_trim_L",
+  "group": "cabin_trim",
+  "explode": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "desc": "Inner sill scuff plate / trim, L",
+  "mat": "plastic"
+ },
+ {
+  "name": "sill_inner_trim_R",
+  "group": "cabin_trim",
+  "explode": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "desc": "Inner sill scuff plate / trim, R",
+  "mat": "plastic"
+ },
+ {
+  "name": "door_front_L_trim_card",
+  "group": "door_trims",
+  "explode": [
+   0.08,
+   0.62,
+   0.04
+  ],
+  "desc": "Front door inner trim card, leather-wrapped, L",
+  "mat": "leather_black"
+ },
+ {
+  "name": "door_front_L_trim_insert",
+  "group": "door_trims",
+  "explode": [
+   0.08,
+   0.62,
+   0.04
+  ],
+  "desc": "Front door white leather upper insert, L",
+  "mat": "leather_white"
+ },
+ {
+  "name": "door_front_L_armrest",
+  "group": "door_trims",
+  "explode": [
+   0.08,
+   0.62,
+   0.04
+  ],
+  "desc": "Front door armrest and pull handle, white leather, L",
+  "mat": "leather_white"
+ },
+ {
+  "name": "door_front_L_speaker",
+  "group": "door_trims",
+  "explode": [
+   0.08,
+   0.62,
+   0.04
+  ],
+  "desc": "Front door woofer grille (200 mm) with chrome ring, L",
+  "mat": "dark_chrome"
+ },
+ {
+  "name": "door_front_L_window_switch",
+  "group": "door_trims",
+  "explode": [
+   0.08,
+   0.62,
+   0.04
+  ],
+  "desc": "Front door window / mirror switch pack, gloss black, L",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "door_front_L_release_handle",
+  "group": "door_trims",
+  "explode": [
+   0.08,
+   0.62,
+   0.04
+  ],
+  "desc": "Front door electronic release handle (interior), L",
+  "mat": "dark_chrome"
+ },
+ {
+  "name": "door_rear_lower_L_trim_card",
+  "group": "door_trims",
+  "explode": [
+   -0.04,
+   0.66,
+   0.02
+  ],
+  "desc": "Rear lower door inner trim card, leather-wrapped, L",
+  "mat": "leather_black"
+ },
+ {
+  "name": "door_rear_lower_L_trim_insert",
+  "group": "door_trims",
+  "explode": [
+   -0.04,
+   0.66,
+   0.02
+  ],
+  "desc": "Rear lower door white leather upper insert, L",
+  "mat": "leather_white"
+ },
+ {
+  "name": "door_rear_lower_L_armrest",
+  "group": "door_trims",
+  "explode": [
+   -0.04,
+   0.66,
+   0.02
+  ],
+  "desc": "Rear door armrest and pull handle, white leather, L",
+  "mat": "leather_white"
+ },
+ {
+  "name": "door_rear_lower_L_speaker",
+  "group": "door_trims",
+  "explode": [
+   -0.04,
+   0.66,
+   0.02
+  ],
+  "desc": "Rear door speaker grille with chrome ring, L",
+  "mat": "dark_chrome"
+ },
+ {
+  "name": "door_rear_lower_L_window_switch",
+  "group": "door_trims",
+  "explode": [
+   -0.04,
+   0.66,
+   0.02
+  ],
+  "desc": "Rear door window switch pack, gloss black, L",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "falcon_L_switch",
+  "group": "door_trims",
+  "explode": [
+   -0.04,
+   0.66,
+   0.02
+  ],
+  "desc": "Falcon-wing door open/close switch on B-pillar, L",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "door_front_R_trim_card",
+  "group": "door_trims",
+  "explode": [
+   0.08,
+   -0.62,
+   0.04
+  ],
+  "desc": "Front door inner trim card, leather-wrapped, R",
+  "mat": "leather_black"
+ },
+ {
+  "name": "door_front_R_trim_insert",
+  "group": "door_trims",
+  "explode": [
+   0.08,
+   -0.62,
+   0.04
+  ],
+  "desc": "Front door white leather upper insert, R",
+  "mat": "leather_white"
+ },
+ {
+  "name": "door_front_R_armrest",
+  "group": "door_trims",
+  "explode": [
+   0.08,
+   -0.62,
+   0.04
+  ],
+  "desc": "Front door armrest and pull handle, white leather, R",
+  "mat": "leather_white"
+ },
+ {
+  "name": "door_front_R_speaker",
+  "group": "door_trims",
+  "explode": [
+   0.08,
+   -0.62,
+   0.04
+  ],
+  "desc": "Front door woofer grille (200 mm) with chrome ring, R",
+  "mat": "dark_chrome"
+ },
+ {
+  "name": "door_front_R_window_switch",
+  "group": "door_trims",
+  "explode": [
+   0.08,
+   -0.62,
+   0.04
+  ],
+  "desc": "Front door window / mirror switch pack, gloss black, R",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "door_front_R_release_handle",
+  "group": "door_trims",
+  "explode": [
+   0.08,
+   -0.62,
+   0.04
+  ],
+  "desc": "Front door electronic release handle (interior), R",
+  "mat": "dark_chrome"
+ },
+ {
+  "name": "door_rear_lower_R_trim_card",
+  "group": "door_trims",
+  "explode": [
+   -0.04,
+   -0.66,
+   0.02
+  ],
+  "desc": "Rear lower door inner trim card, leather-wrapped, R",
+  "mat": "leather_black"
+ },
+ {
+  "name": "door_rear_lower_R_trim_insert",
+  "group": "door_trims",
+  "explode": [
+   -0.04,
+   -0.66,
+   0.02
+  ],
+  "desc": "Rear lower door white leather upper insert, R",
+  "mat": "leather_white"
+ },
+ {
+  "name": "door_rear_lower_R_armrest",
+  "group": "door_trims",
+  "explode": [
+   -0.04,
+   -0.66,
+   0.02
+  ],
+  "desc": "Rear door armrest and pull handle, white leather, R",
+  "mat": "leather_white"
+ },
+ {
+  "name": "door_rear_lower_R_speaker",
+  "group": "door_trims",
+  "explode": [
+   -0.04,
+   -0.66,
+   0.02
+  ],
+  "desc": "Rear door speaker grille with chrome ring, R",
+  "mat": "dark_chrome"
+ },
+ {
+  "name": "door_rear_lower_R_window_switch",
+  "group": "door_trims",
+  "explode": [
+   -0.04,
+   -0.66,
+   0.02
+  ],
+  "desc": "Rear door window switch pack, gloss black, R",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "falcon_R_switch",
+  "group": "door_trims",
+  "explode": [
+   -0.04,
+   -0.66,
+   0.02
+  ],
+  "desc": "Falcon-wing door open/close switch on B-pillar, R",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "falcon_L_roof_inner_trim",
+  "group": "falcon_wings",
+  "explode": [
+   -0.08,
+   0.52,
+   0.86
+  ],
+  "desc": "Falcon-wing roof inner headliner / Alcantara lining, L",
+  "mat": "alcantara"
+ },
+ {
+  "name": "falcon_L_window_trim",
+  "group": "falcon_wings",
+  "explode": [
+   -0.08,
+   0.52,
+   0.86
+  ],
+  "desc": "Falcon-wing window frame inner trim / headliner edge, L",
+  "mat": "leather_black"
+ },
+ {
+  "name": "falcon_L_grab_handle",
+  "group": "falcon_wings",
+  "explode": [
+   -0.08,
+   0.52,
+   0.86
+  ],
+  "desc": "Falcon-wing inner roof grab handle, white leather, L",
+  "mat": "leather_white"
+ },
+ {
+  "name": "falcon_L_hinge_primary",
+  "group": "falcon_wings",
+  "explode": [
+   -0.024,
+   0.156,
+   0.258
+  ],
+  "desc": "Falcon-wing primary hinge at roof spine, L (2x M10 pivot bolts)",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "falcon_L_hinge_bolts",
+  "group": "falcon_wings",
+  "explode": [
+   -0.024,
+   0.156,
+   0.258
+  ],
+  "desc": "Falcon-wing primary hinge bolts (2x M10 flange hex), L",
+  "mat": "zinc"
+ },
+ {
+  "name": "falcon_L_hinge_secondary",
+  "group": "falcon_wings",
+  "explode": [
+   -0.024,
+   0.156,
+   0.258
+  ],
+  "desc": "Falcon-wing secondary hinge (upper door to lower door / rail), L",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "falcon_L_torsion_spring_f",
+  "group": "falcon_wings",
+  "explode": [
+   -0.036000000000000004,
+   0.234,
+   0.387
+  ],
+  "desc": "Falcon-wing high-tension torsion spring (front/primary), 7 turns, L",
+  "mat": "spring_steel"
+ },
+ {
+  "name": "falcon_L_torsion_spring_r",
+  "group": "falcon_wings",
+  "explode": [
+   -0.036000000000000004,
+   0.234,
+   0.387
+  ],
+  "desc": "Falcon-wing high-tension torsion spring (rear/secondary), 7 turns, L",
+  "mat": "spring_steel"
+ },
+ {
+  "name": "falcon_L_strut_f",
+  "group": "falcon_wings",
+  "explode": [
+   -0.052000000000000005,
+   0.338,
+   0.559
+  ],
+  "desc": "Falcon-wing electro-mechanical strut (front primary), motor + spindle + ball joints, L",
+  "mat": "inverter"
+ },
+ {
+  "name": "falcon_L_strut_r",
+  "group": "falcon_wings",
+  "explode": [
+   -0.052000000000000005,
+   0.338,
+   0.559
+  ],
+  "desc": "Falcon-wing electro-mechanical strut (rear primary), motor + spindle + ball joints, L",
+  "mat": "inverter"
+ },
+ {
+  "name": "falcon_L_latch",
+  "group": "falcon_wings",
+  "explode": [
+   -0.04,
+   0.26,
+   0.43
+  ],
+  "desc": "Falcon-wing power latch and striker mechanism, L",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "falcon_L_wire_harness",
+  "group": "falcon_wings",
+  "explode": [
+   -0.04,
+   0.26,
+   0.43
+  ],
+  "desc": "Falcon-wing wiring harness, front-to-rear along spine, L",
+  "mat": "hv_orange"
+ },
+ {
+  "name": "falcon_R_roof_inner_trim",
+  "group": "falcon_wings",
+  "explode": [
+   -0.08,
+   -0.52,
+   0.86
+  ],
+  "desc": "Falcon-wing roof inner headliner / Alcantara lining, R",
+  "mat": "alcantara"
+ },
+ {
+  "name": "falcon_R_window_trim",
+  "group": "falcon_wings",
+  "explode": [
+   -0.08,
+   -0.52,
+   0.86
+  ],
+  "desc": "Falcon-wing window frame inner trim / headliner edge, R",
+  "mat": "leather_black"
+ },
+ {
+  "name": "falcon_R_grab_handle",
+  "group": "falcon_wings",
+  "explode": [
+   -0.08,
+   -0.52,
+   0.86
+  ],
+  "desc": "Falcon-wing inner roof grab handle, white leather, R",
+  "mat": "leather_white"
+ },
+ {
+  "name": "falcon_R_hinge_primary",
+  "group": "falcon_wings",
+  "explode": [
+   -0.024,
+   -0.156,
+   0.258
+  ],
+  "desc": "Falcon-wing primary hinge at roof spine, R (2x M10 pivot bolts)",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "falcon_R_hinge_bolts",
+  "group": "falcon_wings",
+  "explode": [
+   -0.024,
+   -0.156,
+   0.258
+  ],
+  "desc": "Falcon-wing primary hinge bolts (2x M10 flange hex), R",
+  "mat": "zinc"
+ },
+ {
+  "name": "falcon_R_hinge_secondary",
+  "group": "falcon_wings",
+  "explode": [
+   -0.024,
+   -0.156,
+   0.258
+  ],
+  "desc": "Falcon-wing secondary hinge (upper door to lower door / rail), R",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "falcon_R_torsion_spring_f",
+  "group": "falcon_wings",
+  "explode": [
+   -0.036000000000000004,
+   -0.234,
+   0.387
+  ],
+  "desc": "Falcon-wing high-tension torsion spring (front/primary), 7 turns, R",
+  "mat": "spring_steel"
+ },
+ {
+  "name": "falcon_R_torsion_spring_r",
+  "group": "falcon_wings",
+  "explode": [
+   -0.036000000000000004,
+   -0.234,
+   0.387
+  ],
+  "desc": "Falcon-wing high-tension torsion spring (rear/secondary), 7 turns, R",
+  "mat": "spring_steel"
+ },
+ {
+  "name": "falcon_R_strut_f",
+  "group": "falcon_wings",
+  "explode": [
+   -0.052000000000000005,
+   -0.338,
+   0.559
+  ],
+  "desc": "Falcon-wing electro-mechanical strut (front primary), motor + spindle + ball joints, R",
+  "mat": "inverter"
+ },
+ {
+  "name": "falcon_R_strut_r",
+  "group": "falcon_wings",
+  "explode": [
+   -0.052000000000000005,
+   -0.338,
+   0.559
+  ],
+  "desc": "Falcon-wing electro-mechanical strut (rear primary), motor + spindle + ball joints, R",
+  "mat": "inverter"
+ },
+ {
+  "name": "falcon_R_latch",
+  "group": "falcon_wings",
+  "explode": [
+   -0.04,
+   -0.26,
+   0.43
+  ],
+  "desc": "Falcon-wing power latch and striker mechanism, R",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "falcon_R_wire_harness",
+  "group": "falcon_wings",
+  "explode": [
+   -0.04,
+   -0.26,
+   0.43
+  ],
+  "desc": "Falcon-wing wiring harness, front-to-rear along spine, R",
+  "mat": "hv_orange"
+ },
+ {
+  "name": "seat_belts",
+  "group": "cabin_trim",
+  "explode": [
+   0.03,
+   0.0,
+   0.44
+  ],
+  "desc": "Seat-belt webbing (front + second row) with anchor bolts",
+  "mat": "webbing"
+ },
+ {
+  "name": "rear_view_mirror",
+  "group": "cabin_trim",
+  "explode": [
+   0.03,
+   0.0,
+   0.44
+  ],
+  "desc": "Frameless auto-dimming interior rear-view mirror",
+  "mat": "trim_black"
+ },
+ {
+  "name": "sun_visors",
+  "group": "cabin_trim",
+  "explode": [
+   0.03,
+   0.0,
+   0.44
+  ],
+  "desc": "Dual sun visors, folded, Alcantara-trimmed",
+  "mat": "headliner"
+ },
+ {
+  "name": "overhead_console",
+  "group": "cabin_trim",
+  "explode": [
+   0.03,
+   0.0,
+   0.44
+  ],
+  "desc": "Overhead console / SOS & dome lamp panel",
+  "mat": "gloss_black"
+ },
+ {
+  "name": "ambient_door_lighting",
+  "group": "cabin_trim",
+  "explode": [
+   0.03,
+   0.0,
+   0.44
+  ],
+  "desc": "Ambient footwell / sill lighting strips (white)",
+  "mat": "led_soft"
+ },
+ {
+  "name": "front_crash_beam",
+  "group": "cooling",
+  "explode": [
+   0.44,
+   0.0,
+   -0.02
+  ],
+  "desc": "Front bumper aluminium crash beam (B-section extrusion) with cross ribs",
+  "mat": "aluminum"
+ },
+ {
+  "name": "front_crash_boxes",
+  "group": "cooling",
+  "explode": [
+   0.44,
+   0.0,
+   -0.02
+  ],
+  "desc": "Front longitudinal crash boxes (2x) with mounting flanges, bolt-on to shotguns (8x bolts)",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "front_crash_box_bolts",
+  "group": "cooling",
+  "explode": [
+   0.44,
+   0.0,
+   -0.02
+  ],
+  "desc": "Crash-box mounting bolts (8x M10 flange hex)",
+  "mat": "zinc"
+ },
+ {
+  "name": "front_radiators",
+  "group": "cooling",
+  "explode": [
+   0.5,
+   0.0,
+   -0.05
+  ],
+  "desc": "Front cooling stack: low-temperature radiator + high-voltage coolant radiator (2 cores)",
+  "mat": "aluminum_dark"
+ },
+ {
+  "name": "front_radiator_tanks",
+  "group": "cooling",
+  "explode": [
+   0.5,
+   0.0,
+   -0.05
+  ],
+  "desc": "Radiator end tanks / header tanks (4x), glass-filled nylon",
+  "mat": "plastic"
+ },
+ {
+  "name": "front_cooling_hoses",
+  "group": "cooling",
+  "explode": [
+   0.5,
+   0.0,
+   -0.05
+  ],
+  "desc": "Front cooling hose set (4 hoses) – radiator to octovalve / pumps",
+  "mat": "rubber"
+ },
+ {
+  "name": "octovalve",
+  "group": "cooling",
+  "explode": [
+   0.44,
+   0.0,
+   0.02
+  ],
+  "desc": "Octovalve thermal-management multi-port valve (heat pump, battery, cabin, drive units) with actuator",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "supermanifold",
+  "group": "cooling",
+  "explode": [
+   0.44,
+   0.0,
+   0.02
+  ],
+  "desc": "Supermanifold: integrated coolant distribution manifold with 3 branch pipes (battery / drive units)",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "coolant_pumps",
+  "group": "cooling",
+  "explode": [
+   0.44,
+   0.0,
+   0.02
+  ],
+  "desc": "Electric coolant pumps (2x): battery loop pump + drive-unit loop pump",
+  "mat": "cast_alu"
+ },
+ {
+  "name": "coolant_reservoir",
+  "group": "cooling",
+  "explode": [
+   0.44,
+   0.0,
+   0.02
+  ],
+  "desc": "Coolant expansion / degas reservoir (pressurised)",
+  "mat": "plastic"
+ },
+ {
+  "name": "coolant_reservoir_cap",
+  "group": "cooling",
+  "explode": [
+   0.44,
+   0.0,
+   0.02
+  ],
+  "desc": "Coolant reservoir pressure cap (yellow)",
+  "mat": "label_amber"
+ },
+ {
+  "name": "brake_fluid_reservoir",
+  "group": "cooling",
+  "explode": [
+   0.44,
+   0.0,
+   0.02
+  ],
+  "desc": "Brake fluid reservoir with yellow cap",
+  "mat": "plastic"
+ },
+ {
+  "name": "aux_battery_12v",
+  "group": "frunk",
+  "explode": [
+   0.1,
+   0.0,
+   0.3
+  ],
+  "desc": "12 V lithium-ion auxiliary battery (Li-ion LV pack)",
+  "mat": "plastic"
+ },
+ {
+  "name": "aux_battery_terminal_pos",
+  "group": "frunk",
+  "explode": [
+   0.1,
+   0.0,
+   0.3
+  ],
+  "desc": "12 V battery positive terminal / jump post (+), red",
+  "mat": "badge_red"
+ },
+ {
+  "name": "aux_battery_terminal_neg",
+  "group": "frunk",
+  "explode": [
+   0.1,
+   0.0,
+   0.3
+  ],
+  "desc": "12 V battery negative terminal / jump post (-)",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "liftgate_power_strut_L",
+  "group": "liftgate",
+  "explode": [
+   -0.325,
+   0.0,
+   0.29900000000000004
+  ],
+  "desc": "Liftgate electro-mechanical power strut, L (spindle drive + gas spring, ball joints)",
+  "mat": "inverter"
+ },
+ {
+  "name": "liftgate_power_strut_R",
+  "group": "liftgate",
+  "explode": [
+   -0.325,
+   0.0,
+   0.29900000000000004
+  ],
+  "desc": "Liftgate electro-mechanical power strut, R (spindle drive + gas spring, ball joints)",
+  "mat": "inverter"
+ },
+ {
+  "name": "door_front_L_hinges",
+  "group": "front_doors",
+  "explode": [
+   0.08,
+   0.62,
+   0.04
+  ],
+  "desc": "Front door hinges, upper + lower, L (forged steel, 2x pivot pins)",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "door_front_L_hinge_bolts",
+  "group": "front_doors",
+  "explode": [
+   0.08,
+   0.62,
+   0.04
+  ],
+  "desc": "Front door hinge bolts (4x M8 Torx), L",
+  "mat": "zinc"
+ },
+ {
+  "name": "door_rear_lower_L_hinges",
+  "group": "rear_doors",
+  "explode": [
+   -0.04,
+   0.66,
+   0.02
+  ],
+  "desc": "Falcon-wing lower door hinges (secondary hinge carriers), upper + lower, L",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "door_front_R_hinges",
+  "group": "front_doors",
+  "explode": [
+   0.08,
+   -0.62,
+   0.04
+  ],
+  "desc": "Front door hinges, upper + lower, R (forged steel, 2x pivot pins)",
+  "mat": "dark_steel"
+ },
+ {
+  "name": "door_front_R_hinge_bolts",
+  "group": "front_doors",
+  "explode": [
+   0.08,
+   -0.62,
+   0.04
+  ],
+  "desc": "Front door hinge bolts (4x M8 Torx), R",
+  "mat": "zinc"
+ },
+ {
+  "name": "door_rear_lower_R_hinges",
+  "group": "rear_doors",
+  "explode": [
+   -0.04,
+   -0.66,
+   0.02
+  ],
+  "desc": "Falcon-wing lower door hinges (secondary hinge carriers), upper + lower, R",
+  "mat": "dark_steel"
+ }
+]

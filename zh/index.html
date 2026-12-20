@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tesla Model X Plaid · 交互式全车拆解模型</title>
+<link rel="icon" href="data:," />
+<link rel="stylesheet" href="../style.css" />
+<script type="importmap">
+{ "imports": { "three": "../vendor/three.module.js", "three/addons/": "../vendor/addons/" } }
+</script>
+</head>
+<body>
+<div class="top-links"><a href="./plate.html">爆炸图海报 ↗</a><a href="../" class="accent" lang="en">EN</a></div>
+<canvas id="scene"></canvas>
+<div id="vignette"></div>
+<div id="labels"></div>
+
+<!-- loading overlay -->
+<div id="loader">
+  <div class="loader-box">
+    <div class="loader-kicker">PROCEDURAL VEHICLE MODEL</div>
+    <div class="loader-title">TESLA MODEL X <span>PLAID</span></div>
+    <div class="loader-sub">正在载入 588 个零件 · 7,920 颗电芯 · 789,080 个三角面</div>
+    <div class="loader-bar"><div id="loader-fill"></div></div>
+    <div class="loader-pct" id="loader-pct">0%</div>
+  </div>
+</div>
+
+<!-- header -->
+<header class="brand">
+  <div class="brand-mark"><span></span></div>
+  <div class="brand-text">
+    <div class="brand-kicker">2023 · STEALTH GREY · SIX-SEAT · TRI-MOTOR</div>
+    <h1>TESLA MODEL X <em>PLAID</em></h1>
+    <p>程序化全车结构复原 · 交互式爆炸图 <span>INTERACTIVE EXPLODED VIEW</span></p>
+  </div>
+  <div class="stats">
+    <div class="stat"><b id="stat-parts">588</b><small>零件 PARTS</small></div>
+    <div class="stat"><b>7,920</b><small>18650 电芯</small></div>
+    <div class="stat"><b>3</b><small>电机 MOTORS</small></div>
+    <div class="stat"><b>1,020</b><small>马力 HP</small></div>
+  </div>
+</header>
+
+<!-- view presets -->
+<nav class="presets" id="presets">
+  <button data-preset="hero" class="active">整车 <small>ASSEMBLED</small></button>
+  <button data-preset="exploded">爆炸图 <small>EXPLODED</small></button>
+  <button data-preset="front">前脸 <small>FRONT</small></button>
+  <button data-preset="chassis">底盘·三电 <small>CHASSIS</small></button>
+  <button data-preset="battery">电池包 <small>BATTERY</small></button>
+  <button data-preset="cabin">座舱 <small>CABIN</small></button>
+</nav>
+
+<!-- left panel: controls -->
+<aside class="panel panel-left" id="panel-left">
+  <div class="panel-head">
+    <span>分解控制 <small>DISASSEMBLY</small></span>
+    <span class="pill" id="explode-readout">0%</span>
+  </div>
+  <div class="slider-wrap">
+    <input id="explode-slider" type="range" min="0" max="100" value="0" step="1" />
+    <div class="slider-scale"><span>整车</span><span>25</span><span>50</span><span>75</span><span>完全分解</span></div>
+  </div>
+  <div class="quick-row">
+    <button id="btn-collapse" class="ghost">合拢 <small>COLLAPSE</small></button>
+    <button id="btn-explode" class="solid">一键分解 <small>EXPLODE</small></button>
+  </div>
+
+  <div class="divider"></div>
+  <div class="section-title">结构层 <small>LAYERS</small></div>
+  <div class="layers" id="layers"></div>
+
+  <div class="divider"></div>
+  <div class="section-title">显示选项 <small>DISPLAY</small></div>
+  <div class="toggles">
+    <label class="switch"><input type="checkbox" id="toggle-labels" checked><span></span>结构标注</label>
+    <label class="switch"><input type="checkbox" id="toggle-rotate"><span></span>自动旋转</label>
+    <label class="switch"><input type="checkbox" id="toggle-wire"><span></span>线框模式</label>
+  </div>
+  <div class="mini-note">左键旋转 · 滚轮缩放 · 右键平移 · 单击零件查看详情</div>
+</aside>
+
+<!-- right panel: info + library -->
+<aside class="panel panel-right" id="panel-right">
+  <div class="tabs">
+    <button class="tab active" data-tab="info">零件详情 <small>INFO</small></button>
+    <button class="tab" data-tab="library">部件库 <small>588</small></button>
+  </div>
+
+  <div class="tab-body" id="tab-info">
+    <div id="info-empty">
+      <div class="empty-glyph">◎</div>
+      <div class="empty-title">选择一个零件</div>
+      <p>在三维视图中点击任意零件，或切换到「部件库」检索 588 个组成单元。拖动左侧滑块即可将整车拆解为爆炸图。</p>
+      <div class="spec-grid">
+        <div><b>5,057 × 1,999 × 1,680</b><span>长 × 宽 × 高 (mm)</span></div>
+        <div><b>2,965 mm</b><span>轴距 WHEELBASE</span></div>
+        <div><b>0.24 Cd</b><span>风阻系数</span></div>
+        <div><b>22″ Turbine</b><span>265/35 &amp; 285/35 R22</span></div>
+        <div><b>110s72p</b><span>5 模组 · 407 V</span></div>
+        <div><b>395 / 365 mm</b><span>前 / 后通风制动盘</span></div>
+      </div>
+    </div>
+    <div id="info-card" class="hidden">
+      <div class="part-group" id="info-group">GROUP</div>
+      <div class="part-name" id="info-name">part_name</div>
+      <p class="part-desc" id="info-desc"></p>
+      <div class="meta-grid">
+        <div><span>结构层 LAYER</span><b id="info-layer">—</b></div>
+        <div><span>材质 MATERIAL</span><b id="info-mat">—</b></div>
+        <div><span>爆炸向量 VECTOR</span><b id="info-vec">—</b></div>
+        <div><span>归类 GROUP</span><b id="info-groupright">—</b></div>
+      </div>
+      <div class="info-actions">
+        <button id="btn-focus" class="solid small">聚焦零件 <small>FOCUS</small></button>
+        <button id="btn-clear" class="ghost small">取消选择</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="tab-body hidden" id="tab-library">
+    <div class="search-wrap">
+      <input id="search" type="text" placeholder="搜索：battery / 翼门 / brake / 座椅 …" autocomplete="off" />
+      <span id="search-count">588 / 588</span>
+    </div>
+    <div class="chips" id="chips"></div>
+    <div class="part-list" id="part-list"></div>
+  </div>
+</aside>
+
+<footer class="hint">
+  <span><kbd>E</kbd> 分解 / 合拢</span>
+  <span><kbd>L</kbd> 标注</span>
+  <span><kbd>R</kbd> 旋转</span>
+  <span><kbd>Esc</kbd> 取消选择</span>
+  <span class="sep">·</span>
+  <span>程序化参数模型 · 非原厂 CAD · 仅供结构展示与学习</span>
+</footer>
+
+<div id="toast"></div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

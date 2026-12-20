@@ -40,14 +40,23 @@ Notes:
 
 ## 4. Site deployment checks
 
+Repository: https://github.com/guoyunfeifeifei/tesla-model-x  
+Live site: https://guoyunfeifeifei.github.io/tesla-model-x/
+
 | Check | Result |
 |---|---|
 | Repository visibility | Public |
-| Commit identity | noreply address on all commits |
+| Commit identity | guoyunfeifei <77441586+guoyunfeifei@users.noreply.github.com> on author and committer |
 | Privacy scan | No private email, local absolute paths, API keys, or environment files |
 | Pages source | main branch, root directory |
-| English root page | index.html returns 200 and references relative assets |
-| Chinese page | /zh/index.html returns 200, links to English root and Chinese plate |
-| Plates | /plate.html and /zh/plate.html return 200 |
-| Model asset | /assets/model.glb returns 200 with 66.8 MB content |
 | Pages status | built |
+| English root page | 200, 588 parts loaded in headless Chromium, 0 CJK characters, 0 page errors |
+| Chinese page /zh/ | 200, 588 parts loaded in headless Chromium, 0 page errors |
+| English plate /plate.html | 200, image natural width 2560 |
+| Chinese plate /zh/plate.html | 200, image natural width 2560 |
+| /assets/model.glb | 200, 66,776,664 bytes, model/gltf-binary |
+| /assets/manifest.json | 200 |
+| /assets/exploded_diagram_en.png | 200, 2,236,067 bytes |
+| /assets/exploded_diagram_zh.png | 200, 2,242,794 bytes |
+| /app.js, /zh/app.js, vendor, fonts | 200 |
+| Large file note | GitHub warns that assets/model.glb is 63.68 MB, above its 50 MB recommendation and below the 100 MB hard limit. The file serves normally. |
